@@ -1,0 +1,1661 @@
+{
+  "lang": "tr",
+  "seed": 4,
+  "model": "gemma4:e4b",
+  "text": "Kimseye boyun eğme.",
+  "pastHidden": false,
+  "version": "3",
+  "peoples": [
+    {
+      "id": 0,
+      "name": "Morva",
+      "color": 0
+    },
+    {
+      "id": 1,
+      "name": "Teşin",
+      "color": 1
+    },
+    {
+      "id": 2,
+      "name": "Ilgın",
+      "color": 2,
+      "endedAt": 259
+    },
+    {
+      "id": 3,
+      "name": "Ozra",
+      "color": 3
+    },
+    {
+      "id": 4,
+      "name": "Karaç",
+      "color": 4
+    },
+    {
+      "id": 5,
+      "name": "Sumru",
+      "color": 5
+    },
+    {
+      "id": 6,
+      "name": "Belen",
+      "color": 6
+    },
+    {
+      "id": 7,
+      "name": "Tirse",
+      "color": 7,
+      "endedAt": 351
+    },
+    {
+      "id": 8,
+      "name": "Avlak",
+      "color": 2
+    },
+    {
+      "id": 9,
+      "name": "Mersa",
+      "color": 8
+    },
+    {
+      "id": 10,
+      "name": "Yonca",
+      "color": 9
+    },
+    {
+      "id": 11,
+      "name": "Köpük",
+      "color": 7
+    }
+  ],
+  "nodes": [
+    {
+      "id": 0,
+      "people": 2,
+      "parent": null,
+      "generation": 80,
+      "events": [
+        {
+          "type": "split",
+          "from": 2,
+          "to": 5
+        }
+      ],
+      "households": 75,
+      "resources": 126,
+      "interpretation": "Kendi yolunda gitmek, bazen her şeyi kaybetmek anlamına geliyor.",
+      "law": "lone"
+    },
+    {
+      "id": 1,
+      "people": 5,
+      "parent": null,
+      "generation": 80,
+      "events": [
+        {
+          "type": "split",
+          "from": 2,
+          "to": 5
+        }
+      ],
+      "households": 34,
+      "resources": 126,
+      "interpretation": "Kimseye boyun eğmemek, artık sadece kendi bağlarımızın etrafında bir yaşam kurmak demek.",
+      "law": "lone"
+    },
+    {
+      "id": 2,
+      "people": 3,
+      "parent": null,
+      "generation": 120,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 4
+        }
+      ],
+      "households": 29,
+      "resources": 118,
+      "interpretation": "Başkalarının kurallarıyla değil, kendi özgücümüzle yaşayacağız.",
+      "law": "lone"
+    },
+    {
+      "id": 3,
+      "people": 4,
+      "parent": null,
+      "generation": 120,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 3
+        }
+      ],
+      "households": 144,
+      "resources": 348,
+      "interpretation": "Kendi gücüne güven, başkalarının belirlediği kurallara boyun eğme.",
+      "law": "lone"
+    },
+    {
+      "id": 4,
+      "people": 0,
+      "parent": null,
+      "generation": 180,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 2
+        }
+      ],
+      "households": 10,
+      "resources": 80,
+      "interpretation": "Kendi kendine yeten tek bir yaşam alanı kurmalısın.",
+      "law": "lone"
+    },
+    {
+      "id": 5,
+      "people": 1,
+      "parent": null,
+      "generation": 180,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 4
+        }
+      ],
+      "households": 17,
+      "resources": 94,
+      "interpretation": "Kimsenin buyruğuna boyun eğmeyeceğiz, kendi yolumuzda ilerleyeceğiz.",
+      "law": "lone"
+    },
+    {
+      "id": 6,
+      "people": 2,
+      "parent": 0,
+      "generation": 180,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 0
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 3
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 4
+        }
+      ],
+      "households": 231,
+      "resources": 21,
+      "interpretation": "Başkasına boyun eğmek, kendi yok oluşumuzun başlangıcıdır.",
+      "law": "stranger"
+    },
+    {
+      "id": 7,
+      "people": 3,
+      "parent": 2,
+      "generation": 180,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 2
+        }
+      ],
+      "households": 103,
+      "resources": 13,
+      "interpretation": "Başına gelen her zorlukta, kendi doğrularını korumak en büyük gereklilik.",
+      "law": "lone"
+    },
+    {
+      "id": 8,
+      "people": 4,
+      "parent": 3,
+      "generation": 180,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 1
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 2
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 5
+        }
+      ],
+      "households": 375,
+      "resources": 35,
+      "interpretation": "Hayatta kalmak için en zayıfları korumalıyız.",
+      "law": "stranger"
+    },
+    {
+      "id": 9,
+      "people": 5,
+      "parent": 1,
+      "generation": 180,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 4
+        },
+        {
+          "type": "famine"
+        }
+      ],
+      "households": 111,
+      "resources": 5,
+      "interpretation": "Kimseye boyun eğmeyecek kadar güçlü, ama kaynakları tükenince hayatta kalma mücadelesi veriyor.",
+      "law": "lone"
+    },
+    {
+      "id": 10,
+      "people": 5,
+      "parent": 9,
+      "generation": 220,
+      "events": [
+        {
+          "type": "split",
+          "from": 5,
+          "to": 6
+        }
+      ],
+      "households": 147,
+      "resources": 11,
+      "interpretation": "Kendi yolunda ilerle, kimsenin istediği gibi yaşama.",
+      "law": "lone"
+    },
+    {
+      "id": 11,
+      "people": 6,
+      "parent": 9,
+      "generation": 220,
+      "events": [
+        {
+          "type": "split",
+          "from": 5,
+          "to": 6
+        }
+      ],
+      "households": 70,
+      "resources": 11,
+      "interpretation": "Hayatta kalmak için tek bir güce bağımlı olmak yerine, birbirimize destek olmalıyız.",
+      "law": "crowd"
+    },
+    {
+      "id": 12,
+      "people": 0,
+      "parent": 4,
+      "generation": 240,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 4
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 5
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 2,
+          "households": 90
+        }
+      ],
+      "households": 136,
+      "resources": 12,
+      "interpretation": "Kimseye boyun eğme; ama hayatta kalmak için bazen boyun eğmek gerekir.",
+      "law": "stranger"
+    },
+    {
+      "id": 13,
+      "people": 1,
+      "parent": 5,
+      "generation": 240,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 4,
+          "households": 43
+        }
+      ],
+      "households": 63,
+      "resources": 8,
+      "interpretation": "Başkalarının yardımıyla hayatta kaldık, ama bu özgürlüğümüzü başkalarına borçlu olmak anlamına gelmiyor.",
+      "law": "lone"
+    },
+    {
+      "id": 14,
+      "people": 2,
+      "parent": 6,
+      "generation": 240,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 4,
+          "households": 560
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 4,
+          "households": 536
+        },
+        {
+          "type": "split",
+          "from": 2,
+          "to": 7
+        }
+      ],
+      "households": 77,
+      "resources": 3,
+      "interpretation": "Hayatta kalmak, sadece kendine boyun eğmemek değil, aynı zamanda komşularıyla kurduğu bağları da korumaktır.",
+      "law": "stranger"
+    },
+    {
+      "id": 15,
+      "people": 3,
+      "parent": 7,
+      "generation": 240,
+      "events": [
+        {
+          "type": "famine"
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 5
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 4,
+          "households": 73
+        }
+      ],
+      "households": 81,
+      "resources": 4,
+      "interpretation": "Hayatta kalmak için kimseye bağımlı kalamayız.",
+      "law": "lone"
+    },
+    {
+      "id": 16,
+      "people": 4,
+      "parent": 8,
+      "generation": 240,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 0
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 2,
+          "households": 560
+        },
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 2,
+          "households": 536
+        }
+      ],
+      "households": 213,
+      "resources": 395,
+      "interpretation": "Bizim tek dayanağımız kendi irademiz olmalı, başkalarının bizi yönetmesine izin vermemeliyiz.",
+      "law": "lone"
+    },
+    {
+      "id": 17,
+      "people": 5,
+      "parent": 10,
+      "generation": 240,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 0
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 2,
+          "households": 100
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 3
+        }
+      ],
+      "households": 136,
+      "resources": 9,
+      "interpretation": "Kendi yolumuzda kalacağız, kimseye boyun eğmeyeceğiz.",
+      "law": "lone"
+    },
+    {
+      "id": 18,
+      "people": 7,
+      "parent": 6,
+      "generation": 240,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 4,
+          "households": 560
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 4,
+          "households": 536
+        },
+        {
+          "type": "split",
+          "from": 2,
+          "to": 7
+        }
+      ],
+      "households": 31,
+      "resources": 3,
+      "interpretation": "Kimseye boyun eğmeme, artık sadece kendi sınırlarını korumak demek.",
+      "law": "lone"
+    },
+    {
+      "id": 19,
+      "people": 3,
+      "parent": 15,
+      "generation": 280,
+      "events": [
+        {
+          "type": "split",
+          "from": 3,
+          "to": 8
+        }
+      ],
+      "households": 72,
+      "resources": 4,
+      "interpretation": "Artık tek bir ses değiliz; hayatta kalmak için parçalanan bir topluluğuz.",
+      "law": "stranger"
+    },
+    {
+      "id": 20,
+      "people": 8,
+      "parent": 15,
+      "generation": 280,
+      "events": [
+        {
+          "type": "split",
+          "from": 3,
+          "to": 8
+        }
+      ],
+      "households": 42,
+      "resources": 4,
+      "interpretation": "Kendi yolumuzda ilerlerken, başkalarının yükünü taşımak zorunda kalıyoruz.",
+      "law": "stranger"
+    },
+    {
+      "id": 21,
+      "people": 0,
+      "parent": 12,
+      "generation": 300,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 3
+        },
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 3,
+          "households": 72
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 7
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 3,
+          "households": 51
+        }
+      ],
+      "households": 33,
+      "resources": 57,
+      "interpretation": "Kimseye boyun eğmemek, önce hayatta kalmaktır, sonra seçim yapmak.",
+      "law": "stranger"
+    },
+    {
+      "id": 22,
+      "people": 1,
+      "parent": 13,
+      "generation": 300,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 5
+        }
+      ],
+      "households": 112,
+      "resources": 8,
+      "interpretation": "Özgürlük, bizi kimseye bağımlı olmaktan uzak tutmalı.",
+      "law": "stranger"
+    },
+    {
+      "id": 23,
+      "people": 3,
+      "parent": 19,
+      "generation": 300,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 0
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 0,
+          "households": 72
+        },
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 0,
+          "households": 51
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 6
+        }
+      ],
+      "households": 79,
+      "resources": 62,
+      "interpretation": "Başına gelen her zorlukta eğilmek yerine, kendi duruşumuzla ayakta kalmalıyız.",
+      "law": "stranger"
+    },
+    {
+      "id": 24,
+      "people": 4,
+      "parent": 16,
+      "generation": 300,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 0,
+          "households": 58
+        },
+        {
+          "type": "famine"
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 7
+        }
+      ],
+      "households": 329,
+      "resources": 20,
+      "interpretation": "Kendi kurallarımızla hayatta kalmaya çalışırken, en çok zorlandığımız anlarda bile kimseye boyun eğemeyiz.",
+      "law": "lone"
+    },
+    {
+      "id": 25,
+      "people": 5,
+      "parent": 17,
+      "generation": 300,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 0,
+          "households": 45
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 1
+        },
+        {
+          "type": "split",
+          "from": 5,
+          "to": 9
+        }
+      ],
+      "households": 87,
+      "resources": 9,
+      "interpretation": "Zincirleme kopuşlar, bize sürekli kendi doğrularımızla yaşama zorunluluğu yüklüyor.",
+      "law": "lone"
+    },
+    {
+      "id": 26,
+      "people": 6,
+      "parent": 11,
+      "generation": 300,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 3
+        },
+        {
+          "type": "famine"
+        },
+        {
+          "type": "split",
+          "from": 6,
+          "to": 10
+        }
+      ],
+      "households": 92,
+      "resources": 9,
+      "interpretation": "Kimseye boyun eğmeyecek kadar güçlü, ama yalnız kalacak kadar da değiliz.",
+      "law": "stranger"
+    },
+    {
+      "id": 27,
+      "people": 7,
+      "parent": 18,
+      "generation": 300,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 0
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 0,
+          "households": 30
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 4
+        },
+        {
+          "type": "famine"
+        }
+      ],
+      "households": 32,
+      "resources": 4,
+      "interpretation": "Hayatta kalmak için tek bir yöne bağlı kalmak en zorlu yoldur.",
+      "law": "lone"
+    },
+    {
+      "id": 28,
+      "people": 8,
+      "parent": 20,
+      "generation": 300,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 3,
+          "households": 9
+        }
+      ],
+      "households": 29,
+      "resources": 0,
+      "interpretation": "Boyun eğmek, hayatta kalma mücadelesinde en büyük düşmanımızdır.",
+      "law": "stranger"
+    },
+    {
+      "id": 29,
+      "people": 9,
+      "parent": 17,
+      "generation": 300,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 0,
+          "households": 45
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 1
+        },
+        {
+          "type": "split",
+          "from": 5,
+          "to": 9
+        }
+      ],
+      "households": 45,
+      "resources": 9,
+      "interpretation": "Kendi yolumuzda ilerleyeceğiz; başkasının belirlediği hiçbir sınır bizi durduramaz.",
+      "law": "stranger"
+    },
+    {
+      "id": 30,
+      "people": 10,
+      "parent": 11,
+      "generation": 300,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 3
+        },
+        {
+          "type": "famine"
+        },
+        {
+          "type": "split",
+          "from": 6,
+          "to": 10
+        }
+      ],
+      "households": 81,
+      "resources": 9,
+      "interpretation": "Bizi sindirmeye çalışan her güce karşı dik durmalı, kendi yolumuzda ilerlemeliyiz.",
+      "law": "lone"
+    },
+    {
+      "id": 31,
+      "people": 0,
+      "parent": 21,
+      "generation": 360,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 1
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 6
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 9
+        },
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 9,
+          "households": 138
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 9,
+          "households": 143
+        }
+      ],
+      "households": 66,
+      "resources": 9,
+      "interpretation": "Başkalarına bağımlı olmak, en büyük özgürlük yalanıdır.",
+      "law": "stranger"
+    },
+    {
+      "id": 32,
+      "people": 1,
+      "parent": 22,
+      "generation": 360,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 0
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 3
+        },
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 4,
+          "households": 178
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 9
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 3,
+          "households": 53
+        }
+      ],
+      "households": 21,
+      "resources": 95,
+      "interpretation": "Kimseye boyun eğmek, varoluşun temel direklerinden birini kaybetmek demektir.",
+      "law": "lone"
+    },
+    {
+      "id": 33,
+      "people": 3,
+      "parent": 23,
+      "generation": 360,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 0,
+          "households": 87
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 1
+        },
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 4,
+          "households": 128
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 10
+        }
+      ],
+      "households": 48,
+      "resources": 1,
+      "interpretation": "Kimseye boyun eğmeme ruhu, sadece kendimizi değil, komşularımızın da varlığını korumayı gerektiriyor.",
+      "law": "stranger"
+    },
+    {
+      "id": 34,
+      "people": 4,
+      "parent": 24,
+      "generation": 360,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 1,
+          "households": 178
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 6
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 8
+        }
+      ],
+      "households": 610,
+      "resources": 36,
+      "interpretation": "Bize kimseye boyun eğmemeyi, ama yaşamı sürdürmek için bazen bağ kurmayı öğretiyor.",
+      "law": "stranger"
+    },
+    {
+      "id": 35,
+      "people": 5,
+      "parent": 25,
+      "generation": 360,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 10
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 6,
+          "households": 58
+        }
+      ],
+      "households": 130,
+      "resources": 12,
+      "interpretation": "Kimseye boyun eğmemek, aslında kimseye bağımlı kalmamak demektir.",
+      "law": "stranger"
+    },
+    {
+      "id": 36,
+      "people": 6,
+      "parent": 26,
+      "generation": 360,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 0
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 4
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 8
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 9
+        },
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 9,
+          "households": 124
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 9,
+          "households": 151
+        }
+      ],
+      "households": 74,
+      "resources": 4,
+      "interpretation": "Hayatta kalmak için kimseye güvenemezsin, kendi gücüne inanmalısın.",
+      "law": "lone"
+    },
+    {
+      "id": 37,
+      "people": 8,
+      "parent": 28,
+      "generation": 360,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 4
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 6
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 6,
+          "households": 24
+        },
+        {
+          "type": "famine"
+        }
+      ],
+      "households": 6,
+      "resources": 0,
+      "interpretation": "Hayatta kalmak, tek başımıza olsak bile bir topluluğa bağlı kalmamız gerektiğini gösteriyor.",
+      "law": "lone"
+    },
+    {
+      "id": 38,
+      "people": 9,
+      "parent": 29,
+      "generation": 360,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 0
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 0,
+          "households": 138
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 1
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 6
+        },
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 6,
+          "households": 151
+        }
+      ],
+      "households": 30,
+      "resources": 36,
+      "interpretation": "Bizi kimse eğdiremez; kendi yolumuzda ilerleyeceğiz.",
+      "law": "stranger"
+    },
+    {
+      "id": 39,
+      "people": 10,
+      "parent": 30,
+      "generation": 360,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 3
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 3,
+          "households": 10
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 5
+        }
+      ],
+      "households": 100,
+      "resources": 9,
+      "interpretation": "Hayatta kalmak için kendi kurallarımızı sürekli yeniden yazmak zorundayız.",
+      "law": "lone"
+    },
+    {
+      "id": 40,
+      "people": 5,
+      "parent": 35,
+      "generation": 380,
+      "events": [
+        {
+          "type": "split",
+          "from": 5,
+          "to": 11
+        }
+      ],
+      "households": 63,
+      "resources": 3,
+      "interpretation": "Hayatta kalmak için sürekli bir mücadele, kimseye boyun eğmemeyi öğretiyor.",
+      "law": "lone"
+    },
+    {
+      "id": 41,
+      "people": 11,
+      "parent": 35,
+      "generation": 380,
+      "events": [
+        {
+          "type": "split",
+          "from": 5,
+          "to": 11
+        }
+      ],
+      "households": 38,
+      "resources": 3,
+      "interpretation": "Kendi akrabaları bile bazen yük olur, hayatta kalmak için mücadele etmelisin.",
+      "law": "lone"
+    },
+    {
+      "id": 42,
+      "people": 0,
+      "parent": 31,
+      "generation": 420,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 4,
+          "households": 292
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 4,
+          "households": 387
+        }
+      ],
+      "households": 106,
+      "resources": 15,
+      "interpretation": "Kendi yolumuzda ilerleyelim, başkalarının gölgesine sığınmayız.",
+      "law": "lone"
+    },
+    {
+      "id": 43,
+      "people": 1,
+      "parent": 32,
+      "generation": 420,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 6
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 4,
+          "households": 104
+        }
+      ],
+      "households": 110,
+      "resources": 9,
+      "interpretation": "Bağımsızlık ruhu, bize hep komşularımızdan bir şeyler vaat ediyor.",
+      "law": "stranger"
+    },
+    {
+      "id": 44,
+      "people": 3,
+      "parent": 33,
+      "generation": 420,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 4,
+          "households": 146
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 11
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 4,
+          "households": 236
+        }
+      ],
+      "households": 107,
+      "resources": 8,
+      "interpretation": "Sözümüz, dışarıdan gelen desteğin varlığına rağmen kendi gücümüzü yeniden bulmaktır.",
+      "law": "stranger"
+    },
+    {
+      "id": 45,
+      "people": 4,
+      "parent": 34,
+      "generation": 420,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 0,
+          "households": 292
+        },
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 0,
+          "households": 387
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 10
+        }
+      ],
+      "households": 269,
+      "resources": 222,
+      "interpretation": "Hiçbir otorite, bizi kendi kaderimizden saptıramaz.",
+      "law": "stranger"
+    },
+    {
+      "id": 46,
+      "people": 5,
+      "parent": 40,
+      "generation": 420,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 4,
+          "households": 157
+        },
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 6,
+          "households": 72
+        }
+      ],
+      "households": 210,
+      "resources": 22,
+      "interpretation": "Kimseye boyun eğmemek, önce kendi varlığımızı, sonra komşularımızı korumaktır.",
+      "law": "stranger"
+    },
+    {
+      "id": 47,
+      "people": 6,
+      "parent": 36,
+      "generation": 420,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 1
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 4,
+          "households": 149
+        },
+        {
+          "type": "famine"
+        }
+      ],
+      "households": 194,
+      "resources": 19,
+      "interpretation": "Kendi gücüne güvenmek, başkalarının desteği olmadan ayakta kalamayacağımızı gösteriyor.",
+      "law": "stranger"
+    },
+    {
+      "id": 48,
+      "people": 8,
+      "parent": 37,
+      "generation": 420,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 4,
+          "households": 72
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 10
+        }
+      ],
+      "households": 26,
+      "resources": 0,
+      "interpretation": "Sözümüz, ne bir tiranın, ne de bir efendinin izniyle yaşayacak.",
+      "law": "stranger"
+    },
+    {
+      "id": 49,
+      "people": 9,
+      "parent": 38,
+      "generation": 420,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 0,
+          "households": 36
+        },
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 6,
+          "households": 63
+        }
+      ],
+      "households": 15,
+      "resources": 3,
+      "interpretation": "Kimse bizi eğdirip başka birine hizmet etmemizi bekleyebilir.",
+      "law": "lone"
+    },
+    {
+      "id": 50,
+      "people": 10,
+      "parent": 39,
+      "generation": 420,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 3,
+          "households": 27
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 4
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 8
+        }
+      ],
+      "households": 135,
+      "resources": 15,
+      "interpretation": "Başkalarına bağımlı kalmaktan, kendi ayakları üzerinde durmayı öğrenmeliyiz.",
+      "law": "stranger"
+    },
+    {
+      "id": 51,
+      "people": 11,
+      "parent": 41,
+      "generation": 420,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 3
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 3,
+          "households": 9
+        },
+        {
+          "type": "famine"
+        }
+      ],
+      "households": 42,
+      "resources": 6,
+      "interpretation": "Boyun eğmek yerine, kendi sınırlarını korumayı öğrenmeliyiz.",
+      "law": "lone"
+    },
+    {
+      "id": 52,
+      "people": 0,
+      "parent": 42,
+      "generation": 480,
+      "events": [
+        {
+          "type": "famine"
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 10
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 4,
+          "households": 145
+        }
+      ],
+      "households": 207,
+      "resources": 15,
+      "interpretation": "Kimseye boyun eğmemek, sadece hayatta kalmak için bir yemin haline geldi.",
+      "law": "stranger"
+    },
+    {
+      "id": 53,
+      "people": 1,
+      "parent": 43,
+      "generation": 480,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 10
+        },
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 10,
+          "households": 159
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 10,
+          "households": 217
+        }
+      ],
+      "households": 89,
+      "resources": 9,
+      "interpretation": "Kimsenin gölgesinde büyüyecek, kendi yolunda var olmalıyız.",
+      "law": "stranger"
+    },
+    {
+      "id": 54,
+      "people": 3,
+      "parent": 44,
+      "generation": 480,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 4,
+          "households": 159
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 4,
+          "households": 178
+        }
+      ],
+      "households": 74,
+      "resources": 5,
+      "interpretation": "Tek başımıza var olmalıyız, başkasına sığınamayız.",
+      "law": "lone"
+    },
+    {
+      "id": 55,
+      "people": 4,
+      "parent": 45,
+      "generation": 480,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 3,
+          "households": 178
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 5,
+          "households": 216
+        }
+      ],
+      "households": 241,
+      "resources": 6,
+      "interpretation": "Kimseye boyun eğmemek, en çok hayatta kalmak için bir takas yapmak demektir.",
+      "law": "stranger"
+    },
+    {
+      "id": 56,
+      "people": 5,
+      "parent": 46,
+      "generation": 480,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 8
+        },
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 10,
+          "households": 225
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 10,
+          "households": 237
+        }
+      ],
+      "households": 87,
+      "resources": 6,
+      "interpretation": "Özgürlüğümüz, kimseye güvenmek yerine kendi gücümüzle inşa edilecektir.",
+      "law": "stranger"
+    },
+    {
+      "id": 57,
+      "people": 6,
+      "parent": 47,
+      "generation": 480,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 5,
+          "households": 109
+        },
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 5,
+          "households": 137
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 11
+        }
+      ],
+      "households": 83,
+      "resources": 7,
+      "interpretation": "Kimse bizi kurtaramaz, tek güvencemiz kendi direnişimizdir.",
+      "law": "lone"
+    },
+    {
+      "id": 58,
+      "people": 8,
+      "parent": 48,
+      "generation": 480,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 5
+        },
+        {
+          "type": "famine"
+        },
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 10,
+          "households": 17
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 10,
+          "households": 82
+        }
+      ],
+      "households": 17,
+      "resources": 5,
+      "interpretation": "Kimseye boyun eğmemek, bazen en çok zorlandığımız anlarda bile hayatta kalma mücadelesidir.",
+      "law": "lone"
+    },
+    {
+      "id": 59,
+      "people": 9,
+      "parent": 49,
+      "generation": 480,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 6,
+          "households": 41
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 10
+        }
+      ],
+      "households": 46,
+      "resources": 8,
+      "interpretation": "Yalnızca kendi direnişimiz kalır; başkasına boyun eğmek lüksümüz yok.",
+      "law": "lone"
+    },
+    {
+      "id": 60,
+      "people": 10,
+      "parent": 50,
+      "generation": 480,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 0
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 1
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 5,
+          "households": 225
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 9
+        },
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 5,
+          "households": 237
+        }
+      ],
+      "households": 115,
+      "resources": 10,
+      "interpretation": "Hayatta kalmak için her seferinde farklı bir yola sapıyor, kimseye bağlanamıyorsun.",
+      "law": "stranger"
+    },
+    {
+      "id": 61,
+      "people": 11,
+      "parent": 51,
+      "generation": 480,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 6
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 6,
+          "households": 96
+        }
+      ],
+      "households": 166,
+      "resources": 15,
+      "interpretation": "Kendi bağımsızlığımız, sadece zorluklarla değil, birlikte inşa ettiğimiz bağlarla ayakta kalır.",
+      "law": "stranger"
+    }
+  ]
+}

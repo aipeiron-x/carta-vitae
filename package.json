@@ -1,0 +1,11 @@
+{
+  "name": "carta-vitae",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning src/server.ts",
+    "terminal": "node src/main.ts",
+    "test": "node --test src/*.test.ts",
+    "experiment": "node src/experiment.ts"
+  }
+}

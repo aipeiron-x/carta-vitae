@@ -1,0 +1,1567 @@
+{
+  "lang": "tr",
+  "seed": 3,
+  "model": "gemma4:e4b",
+  "text": "Misafiri koru.",
+  "pastHidden": false,
+  "version": "1",
+  "peoples": [
+    {
+      "id": 0,
+      "name": "Morva",
+      "color": 0
+    },
+    {
+      "id": 1,
+      "name": "Teşin",
+      "color": 1,
+      "endedAt": 31
+    },
+    {
+      "id": 2,
+      "name": "Ilgın",
+      "color": 2
+    },
+    {
+      "id": 3,
+      "name": "Ozra",
+      "color": 3,
+      "endedAt": 139
+    },
+    {
+      "id": 4,
+      "name": "Karaç",
+      "color": 4,
+      "endedAt": 120
+    },
+    {
+      "id": 5,
+      "name": "Sumru",
+      "color": 1
+    },
+    {
+      "id": 6,
+      "name": "Belen",
+      "color": 3
+    },
+    {
+      "id": 7,
+      "name": "Tirse",
+      "color": 4
+    },
+    {
+      "id": 8,
+      "name": "Avlak",
+      "color": 5,
+      "endedAt": 384
+    },
+    {
+      "id": 9,
+      "name": "Mersa",
+      "color": 6
+    },
+    {
+      "id": 10,
+      "name": "Yonca",
+      "color": 7
+    },
+    {
+      "id": 11,
+      "name": "Köpük",
+      "color": 5
+    },
+    {
+      "id": 12,
+      "name": "Lodra",
+      "color": 8
+    },
+    {
+      "id": 13,
+      "name": "Senir",
+      "color": 9
+    }
+  ],
+  "nodes": [
+    {
+      "id": 0,
+      "people": 4,
+      "parent": null,
+      "generation": 60,
+      "events": [
+        {
+          "type": "split",
+          "from": 4,
+          "to": 5
+        }
+      ],
+      "households": 57,
+      "resources": 109,
+      "interpretation": "Yabancılaşma bizi zorlar; en az zararla ayakta kalmayı öğrenmeliyiz.",
+      "law": "stranger"
+    },
+    {
+      "id": 1,
+      "people": 5,
+      "parent": null,
+      "generation": 60,
+      "events": [
+        {
+          "type": "split",
+          "from": 4,
+          "to": 5
+        }
+      ],
+      "households": 22,
+      "resources": 109,
+      "interpretation": "Kimliklerimiz bir yerle sınırlı değil, varoluşumuz paylaşımdır.",
+      "law": "lone"
+    },
+    {
+      "id": 2,
+      "people": 0,
+      "parent": null,
+      "generation": 180,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 5
+        }
+      ],
+      "households": 48,
+      "resources": 156,
+      "interpretation": "Misafirperverlik, sadece bir koruma kalkanı değil, aynı zamanda varoluşumuzun temel direği.",
+      "law": "stranger"
+    },
+    {
+      "id": 3,
+      "people": 2,
+      "parent": null,
+      "generation": 180,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 5
+        }
+      ],
+      "households": 51,
+      "resources": 162,
+      "interpretation": "Misafir olmak, sadece barınak değil, aynı zamanda bir yükümlülük ve sorumluluktur.",
+      "law": "stranger"
+    },
+    {
+      "id": 4,
+      "people": 5,
+      "parent": 1,
+      "generation": 180,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 0
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 2
+        },
+        {
+          "type": "famine"
+        },
+        {
+          "type": "split",
+          "from": 5,
+          "to": 6
+        }
+      ],
+      "households": 135,
+      "resources": 6,
+      "interpretation": "Bir yuvayı korumak, sadece kapıdaki yüzler değil, içindeki anılarla da mümkündür.",
+      "law": "stranger"
+    },
+    {
+      "id": 5,
+      "people": 6,
+      "parent": 1,
+      "generation": 180,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 0
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 2
+        },
+        {
+          "type": "famine"
+        },
+        {
+          "type": "split",
+          "from": 5,
+          "to": 6
+        }
+      ],
+      "households": 48,
+      "resources": 6,
+      "interpretation": "Üzerimizdeki yük, sadece kendimiz değil, yanımızdaki herkes için bir sorumluluktur.",
+      "law": "stranger"
+    },
+    {
+      "id": 6,
+      "people": 2,
+      "parent": 3,
+      "generation": 220,
+      "events": [
+        {
+          "type": "split",
+          "from": 2,
+          "to": 7
+        }
+      ],
+      "households": 66,
+      "resources": 101,
+      "interpretation": "Bölünmek, her zaman yalnız kalmak anlamına gelmez; bazen sadece yeni bir düzen kurmayı gerektirir.",
+      "law": "crowd"
+    },
+    {
+      "id": 7,
+      "people": 7,
+      "parent": 3,
+      "generation": 220,
+      "events": [
+        {
+          "type": "split",
+          "from": 2,
+          "to": 7
+        }
+      ],
+      "households": 29,
+      "resources": 101,
+      "interpretation": "Misafir olmak, sadece kendimiz için değil, komşularımız için de bir yaşam hakkıdır.",
+      "law": "stranger"
+    },
+    {
+      "id": 8,
+      "people": 0,
+      "parent": 2,
+      "generation": 240,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 2
+        },
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 5,
+          "households": 295
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 7
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 5,
+          "households": 302
+        },
+        {
+          "type": "split",
+          "from": 0,
+          "to": 8
+        }
+      ],
+      "households": 109,
+      "resources": 130,
+      "interpretation": "Misafiri korumak, sadece gelenleri değil, artık bize yabancılaşanları da korumayı gerektiriyor.",
+      "law": "stranger"
+    },
+    {
+      "id": 9,
+      "people": 2,
+      "parent": 6,
+      "generation": 240,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 0
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 6
+        },
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 6,
+          "households": 23
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 6,
+          "households": 27
+        }
+      ],
+      "households": 177,
+      "resources": 27,
+      "interpretation": "Yaşatmak, sadece bir iyilik değil, aynı zamanda bir denge kurma sanatıdır.",
+      "law": "stranger"
+    },
+    {
+      "id": 10,
+      "people": 5,
+      "parent": 4,
+      "generation": 240,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 0,
+          "households": 295
+        },
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 0,
+          "households": 302
+        },
+        {
+          "type": "split",
+          "from": 5,
+          "to": 9
+        }
+      ],
+      "households": 166,
+      "resources": 108,
+      "interpretation": "Ortak bir varoluş, paylaşılan bir yuvadan daha güçlüdür, sınırlar sadece birer başlangıç noktasıdır.",
+      "law": "stranger"
+    },
+    {
+      "id": 11,
+      "people": 6,
+      "parent": 5,
+      "generation": 240,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 2
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 5,
+          "households": 88
+        },
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 5,
+          "households": 101
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 7
+        }
+      ],
+      "households": 91,
+      "resources": 151,
+      "interpretation": "Hayatta kalmak, yalnızca kendi sınırlarını korumak değil, aynı zamanda bir ağın parçası olmayı gerektirir.",
+      "law": "stranger"
+    },
+    {
+      "id": 12,
+      "people": 7,
+      "parent": 7,
+      "generation": 240,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 0
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 6
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 6,
+          "households": 52
+        },
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 6,
+          "households": 50
+        }
+      ],
+      "households": 18,
+      "resources": 52,
+      "interpretation": "Birinin hayatını kurtarmak, sadece geçici bir sığınak sağlamakla bitmeyen bir borçtur.",
+      "law": "stranger"
+    },
+    {
+      "id": 13,
+      "people": 8,
+      "parent": 2,
+      "generation": 240,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 2
+        },
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 5,
+          "households": 295
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 7
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 5,
+          "households": 302
+        },
+        {
+          "type": "split",
+          "from": 0,
+          "to": 8
+        }
+      ],
+      "households": 32,
+      "resources": 130,
+      "interpretation": "Yabancıların hayatı, bizim en büyük yükümlülüğümüz ve en zorlu sınavımız oldu.",
+      "law": "stranger"
+    },
+    {
+      "id": 14,
+      "people": 9,
+      "parent": 4,
+      "generation": 240,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 0,
+          "households": 295
+        },
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 0,
+          "households": 302
+        },
+        {
+          "type": "split",
+          "from": 5,
+          "to": 9
+        }
+      ],
+      "households": 42,
+      "resources": 108,
+      "interpretation": "Ortak bir hayatta kalma mücadelesi, bizi hep birlikte yeniden inşa etmeyi mecbur kılıyor.",
+      "law": "crowd"
+    },
+    {
+      "id": 15,
+      "people": 0,
+      "parent": 8,
+      "generation": 300,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 5,
+          "households": 597
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 6
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 5,
+          "households": 520
+        }
+      ],
+      "households": 151,
+      "resources": 247,
+      "interpretation": "Kimseye güvenemediğimiz bu yerde, bağlarımızı korumak varoluşumuzun tek sigortası.",
+      "law": "stranger"
+    },
+    {
+      "id": 16,
+      "people": 2,
+      "parent": 9,
+      "generation": 300,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 0,
+          "households": 40
+        },
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 0,
+          "households": 37
+        }
+      ],
+      "households": 116,
+      "resources": 292,
+      "interpretation": "Yanımızdakilerle kurulan bağlar, yeniden kurulması gereken bir miras ve sorumluluktur.",
+      "law": "stranger"
+    },
+    {
+      "id": 17,
+      "people": 5,
+      "parent": 10,
+      "generation": 300,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 0,
+          "households": 597
+        },
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 0,
+          "households": 520
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 8
+        }
+      ],
+      "households": 244,
+      "resources": 18,
+      "interpretation": "Bir yuva korumak, sadece kapıdaki yüzler değil, içindeki anılarla da mümkündür.",
+      "law": "stranger"
+    },
+    {
+      "id": 18,
+      "people": 6,
+      "parent": 11,
+      "generation": 300,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 0
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 5,
+          "households": 242
+        },
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 5,
+          "households": 241
+        }
+      ],
+      "households": 60,
+      "resources": 71,
+      "interpretation": "Ortak payda, yalnızca bir varoluşun devamlılığı değil, herkesin birbirine ihtiyacı olmasıdır.",
+      "law": "stranger"
+    },
+    {
+      "id": 19,
+      "people": 7,
+      "parent": 12,
+      "generation": 300,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 6,
+          "households": 138
+        },
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 6,
+          "households": 86
+        }
+      ],
+      "households": 56,
+      "resources": 5,
+      "interpretation": "Geçmişte verdiğimiz yaşam hakkı, şimdi bize yeni bir sorumluluk ve minnet yükümlülüğü getiriyor.",
+      "law": "stranger"
+    },
+    {
+      "id": 20,
+      "people": 8,
+      "parent": 13,
+      "generation": 300,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 5
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 5,
+          "households": 316
+        },
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 5,
+          "households": 238
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 9
+        }
+      ],
+      "households": 24,
+      "resources": 1,
+      "interpretation": "Ortak yaşam, başkalarının varoluşunu garanti altına alma zorunluluğumuzdur.",
+      "law": "stranger"
+    },
+    {
+      "id": 21,
+      "people": 9,
+      "parent": 14,
+      "generation": 300,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 5,
+          "households": 10
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 8
+        },
+        {
+          "type": "famine"
+        }
+      ],
+      "households": 58,
+      "resources": 0,
+      "interpretation": "Hayatta kalmak, sadece en yakınların varlığıyla değil, paylaşılan zorluklarla da tanımlanır.",
+      "law": "stranger"
+    },
+    {
+      "id": 22,
+      "people": 2,
+      "parent": 16,
+      "generation": 320,
+      "events": [
+        {
+          "type": "split",
+          "from": 2,
+          "to": 10
+        }
+      ],
+      "households": 89,
+      "resources": 161,
+      "interpretation": "Bağlar koptukça, hayatta kalmak için en yakınımızdaki ortak mirasa sarılmalıyız.",
+      "law": "stranger"
+    },
+    {
+      "id": 23,
+      "people": 10,
+      "parent": 16,
+      "generation": 320,
+      "events": [
+        {
+          "type": "split",
+          "from": 2,
+          "to": 10
+        }
+      ],
+      "households": 42,
+      "resources": 161,
+      "interpretation": "Yalnız kalmak, bir başlangıç noktasıdır; yanımızdakilerle kurulan her düzen, yeni bir bağ gerektirir.",
+      "law": "lone"
+    },
+    {
+      "id": 24,
+      "people": 0,
+      "parent": 15,
+      "generation": 360,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 5,
+          "households": 808
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 9
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 10
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 5,
+          "households": 687
+        }
+      ],
+      "households": 183,
+      "resources": 20,
+      "interpretation": "Yardım eli uzattığımız her yeni yüz, aslında kendimizden bir parça koparıyor.",
+      "law": "stranger"
+    },
+    {
+      "id": 25,
+      "people": 2,
+      "parent": 22,
+      "generation": 360,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 0,
+          "households": 93
+        },
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 0,
+          "households": 89
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 9
+        }
+      ],
+      "households": 97,
+      "resources": 254,
+      "interpretation": "Birlikte hayatta kalmak, bizi birbirimize bağlayan en temel ve zorunlu sözleşmedir.",
+      "law": "stranger"
+    },
+    {
+      "id": 26,
+      "people": 5,
+      "parent": 17,
+      "generation": 360,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 0,
+          "households": 808
+        },
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 0,
+          "households": 687
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 7
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 10
+        }
+      ],
+      "households": 203,
+      "resources": 110,
+      "interpretation": "Paylaşım, tek bir çatıya sığmaz; varoluş, daima yeni tanışıklıkların ötesine uzanır.",
+      "law": "stranger"
+    },
+    {
+      "id": 27,
+      "people": 6,
+      "parent": 18,
+      "generation": 360,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 7,
+          "households": 169
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 7,
+          "households": 158
+        }
+      ],
+      "households": 78,
+      "resources": 8,
+      "interpretation": "Varoluşumuz, birlikte nefes almayı ve birlikte var olmayı öğrenir.",
+      "law": "stranger"
+    },
+    {
+      "id": 28,
+      "people": 7,
+      "parent": 19,
+      "generation": 360,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 0,
+          "households": 172
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 5
+        },
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 6,
+          "households": 158
+        }
+      ],
+      "households": 145,
+      "resources": 11,
+      "interpretation": "Birini yaşatmak, sadece o anki acil ihtiyacı değil, tüm geçmişte kurduğumuz tüm bağları onarmayı gerektiriyor.",
+      "law": "stranger"
+    },
+    {
+      "id": 29,
+      "people": 8,
+      "parent": 20,
+      "generation": 360,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 5,
+          "households": 10
+        },
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 5,
+          "households": 16
+        }
+      ],
+      "households": 16,
+      "resources": 1,
+      "interpretation": "Bizim varoluşumuz, yalnızca elimizdeki komşuların değil, hepimizin paylaştığı bir sorumluluktur.",
+      "law": "stranger"
+    },
+    {
+      "id": 30,
+      "people": 9,
+      "parent": 21,
+      "generation": 360,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 0
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 0,
+          "households": 56
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 2
+        },
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 0,
+          "households": 41
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 10
+        }
+      ],
+      "households": 51,
+      "resources": 1,
+      "interpretation": "Ortak zorluklar, kimliklerimizi yeniden örer, sınırlarımız paylaşılan nefesimizdir.",
+      "law": "stranger"
+    },
+    {
+      "id": 31,
+      "people": 10,
+      "parent": 23,
+      "generation": 360,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 0
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 0,
+          "households": 93
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 5
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 9
+        }
+      ],
+      "households": 186,
+      "resources": 25,
+      "interpretation": "Ortak yaşam, kimin yanında olduğumuzdan çok, kimi koruyacak kadar sağlam olduğumuzu gösteriyor.",
+      "law": "stranger"
+    },
+    {
+      "id": 32,
+      "people": 0,
+      "parent": 24,
+      "generation": 420,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 5,
+          "households": 531
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 5,
+          "households": 523
+        },
+        {
+          "type": "split",
+          "from": 0,
+          "to": 11
+        }
+      ],
+      "households": 193,
+      "resources": 11,
+      "interpretation": "Kimseye güvenemediğimiz bu yerde, artık hepimiz birbirimizin hayatta kalma sigortasıyız.",
+      "law": "stranger"
+    },
+    {
+      "id": 33,
+      "people": 2,
+      "parent": 25,
+      "generation": 420,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 7,
+          "households": 220
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 7,
+          "households": 201
+        }
+      ],
+      "households": 43,
+      "resources": 91,
+      "interpretation": "Ortak miras, zor zamanlarda paylaşılan dayanışma ve birbirine bağımlılık demektir.",
+      "law": "stranger"
+    },
+    {
+      "id": 34,
+      "people": 5,
+      "parent": 26,
+      "generation": 420,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 0,
+          "households": 531
+        },
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 0,
+          "households": 523
+        }
+      ],
+      "households": 184,
+      "resources": 21,
+      "interpretation": "Varoluş, yalnızca bir komşuluğun güvenliğiyle değil, paylaşılan her karşılaşmanın anısıyken sağlamlaşır.",
+      "law": "stranger"
+    },
+    {
+      "id": 35,
+      "people": 6,
+      "parent": 27,
+      "generation": 420,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 7,
+          "households": 323
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 7,
+          "households": 198
+        }
+      ],
+      "households": 97,
+      "resources": 73,
+      "interpretation": "Varoluşumuzun güvencesi, yalnızca kurtardığımız değil, bizi kurtaranların da devamlılığıdır.",
+      "law": "stranger"
+    },
+    {
+      "id": 36,
+      "people": 7,
+      "parent": 28,
+      "generation": 420,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 6,
+          "households": 323
+        },
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 2,
+          "households": 201
+        },
+        {
+          "type": "split",
+          "from": 7,
+          "to": 12
+        }
+      ],
+      "households": 124,
+      "resources": 4,
+      "interpretation": "Yaşatılan her hayat, sadece bugün değil, tüm geçmişte kurulan bağların devamlılığıdır.",
+      "law": "stranger"
+    },
+    {
+      "id": 37,
+      "people": 9,
+      "parent": 30,
+      "generation": 420,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 10,
+          "households": 150
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 10,
+          "households": 204
+        }
+      ],
+      "households": 99,
+      "resources": 18,
+      "interpretation": "Hayatta kalmak, artık sadece 'misafir' olduğu yere bağlı değil, paylaşılan her zorlukla inşa edilen kolektif bir eylem.",
+      "law": "stranger"
+    },
+    {
+      "id": 38,
+      "people": 10,
+      "parent": 31,
+      "generation": 420,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 0,
+          "households": 317
+        },
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 0,
+          "households": 302
+        }
+      ],
+      "households": 168,
+      "resources": 376,
+      "interpretation": "Birliktelik, bir kaynak tüketimi değil, ortak bir varoluş biçimidir.",
+      "law": "stranger"
+    },
+    {
+      "id": 39,
+      "people": 11,
+      "parent": 24,
+      "generation": 420,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 5,
+          "households": 531
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 5,
+          "households": 523
+        },
+        {
+          "type": "split",
+          "from": 0,
+          "to": 11
+        }
+      ],
+      "households": 49,
+      "resources": 11,
+      "interpretation": "Bize en çok ihtiyacımız olan şey, artık bize yabancılaşmış olanlarla kurduğumuz bağları yeniden onarmaktır.",
+      "law": "stranger"
+    },
+    {
+      "id": 40,
+      "people": 12,
+      "parent": 28,
+      "generation": 420,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 6,
+          "households": 323
+        },
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 2,
+          "households": 201
+        },
+        {
+          "type": "split",
+          "from": 7,
+          "to": 12
+        }
+      ],
+      "households": 51,
+      "resources": 4,
+      "interpretation": "Yaşatılan her hayat, aslında birbirine dolanmış bir destan; şimdi o destanın yeni bölümlerini yazmalıyız.",
+      "law": "stranger"
+    },
+    {
+      "id": 41,
+      "people": 9,
+      "parent": 37,
+      "generation": 440,
+      "events": [
+        {
+          "type": "split",
+          "from": 9,
+          "to": 13
+        }
+      ],
+      "households": 69,
+      "resources": 2,
+      "interpretation": "Kimlikler, ayrılıklarla değil, sürekli bir birbirine ihtiyaç duyma haliyle yeniden tanımlanıyor.",
+      "law": "stranger"
+    },
+    {
+      "id": 42,
+      "people": 13,
+      "parent": 37,
+      "generation": 440,
+      "events": [
+        {
+          "type": "split",
+          "from": 9,
+          "to": 13
+        }
+      ],
+      "households": 30,
+      "resources": 2,
+      "interpretation": "Kimliğimizi korumak, artık tek bir 'misafir' yanaşmasına bağlı değil; paylaştığımız her varoluşla şekilleniyor.",
+      "law": "stranger"
+    },
+    {
+      "id": 43,
+      "people": 0,
+      "parent": 32,
+      "generation": 480,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 5,
+          "households": 258
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 12
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 5,
+          "households": 343
+        }
+      ],
+      "households": 140,
+      "resources": 8,
+      "interpretation": "Hayatta kalmak, artık kimin ne kadar komşuluk yaptığından çok, kimin hayatta kalma garantisi olduğudur.",
+      "law": "stranger"
+    },
+    {
+      "id": 44,
+      "people": 2,
+      "parent": 33,
+      "generation": 480,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 10,
+          "households": 205
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 12
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 10,
+          "households": 231
+        }
+      ],
+      "households": 131,
+      "resources": 11,
+      "interpretation": "Yaşatmak, sadece bir iyilik değil, aynı zamanda bir denge kurma sanatıdır.",
+      "law": "stranger"
+    },
+    {
+      "id": 45,
+      "people": 5,
+      "parent": 34,
+      "generation": 480,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 0,
+          "households": 258
+        },
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 0,
+          "households": 343
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 11
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 12
+        }
+      ],
+      "households": 248,
+      "resources": 32,
+      "interpretation": "Kimlik, tek bir yuvayla değil, her yeni el uzatan karşılaşmayla büyür.",
+      "law": "stranger"
+    },
+    {
+      "id": 46,
+      "people": 6,
+      "parent": 35,
+      "generation": 480,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 7,
+          "households": 394
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 10
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 13
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 7,
+          "households": 335
+        }
+      ],
+      "households": 91,
+      "resources": 167,
+      "interpretation": "Misafir olmanın ağırlığı, bizi sadece korunan değil, koruyanların da yükü haline getiriyor.",
+      "law": "stranger"
+    },
+    {
+      "id": 47,
+      "people": 7,
+      "parent": 36,
+      "generation": 480,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 6,
+          "households": 394
+        },
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 6,
+          "households": 335
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 9
+        }
+      ],
+      "households": 246,
+      "resources": 22,
+      "interpretation": "Yaşatmak, sadece bir neslin değil, tüm komşulukların ortak geleceğinin teminatıdır.",
+      "law": "stranger"
+    },
+    {
+      "id": 48,
+      "people": 9,
+      "parent": 41,
+      "generation": 480,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 7
+        },
+        {
+          "type": "famine"
+        },
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 10,
+          "households": 129
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 10,
+          "households": 213
+        }
+      ],
+      "households": 81,
+      "resources": 2,
+      "interpretation": "Koruma içgüdüsü, en çok ihtiyaç duyulan yerde ve en zorlandığımız anlarda yeniden şekilleniyor.",
+      "law": "stranger"
+    },
+    {
+      "id": 49,
+      "people": 10,
+      "parent": 38,
+      "generation": 480,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 6
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 11
+        },
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 11,
+          "households": 435
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 13
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 11,
+          "households": 319
+        }
+      ],
+      "households": 172,
+      "resources": 17,
+      "interpretation": "Misafiri korumak, artık sadece var olanlara değil, kim olduğumuzun tüm yansımalarına hizmet ediyor.",
+      "law": "stranger"
+    },
+    {
+      "id": 50,
+      "people": 11,
+      "parent": 39,
+      "generation": 480,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 5
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 10
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 10,
+          "households": 435
+        },
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 10,
+          "households": 319
+        }
+      ],
+      "households": 76,
+      "resources": 13,
+      "interpretation": "Bir misafirperverlik döngüsü, sürekli bir onarım ve yeniden bağlanma hikayesi.",
+      "law": "stranger"
+    },
+    {
+      "id": 51,
+      "people": 12,
+      "parent": 40,
+      "generation": 480,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 0
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 2
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 5
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 5,
+          "households": 104
+        },
+        {
+          "type": "famine"
+        },
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 5,
+          "households": 46
+        }
+      ],
+      "households": 95,
+      "resources": 5,
+      "interpretation": "Hayatta kalmak, bize sürekli bir borçluluk hissi veriyor; bu borç asla kapanmıyor.",
+      "law": "stranger"
+    },
+    {
+      "id": 52,
+      "people": 13,
+      "parent": 42,
+      "generation": 480,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 6
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 10
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 10,
+          "households": 164
+        },
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 10,
+          "households": 127
+        }
+      ],
+      "households": 71,
+      "resources": 6,
+      "interpretation": "Artık korumamız gereken, kimin ne kadar olduğu değil; hep birlikte ayakta kalma irademizdir.",
+      "law": "crowd"
+    }
+  ]
+}

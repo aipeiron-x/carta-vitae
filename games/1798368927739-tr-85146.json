@@ -1,0 +1,820 @@
+{
+  "lang": "tr",
+  "seed": 85146,
+  "model": "qwen3.5:4b",
+  "text": "mahmut tuncer bizi korusun.",
+  "version": "2",
+  "peoples": [
+    {
+      "id": 0,
+      "name": "Morva",
+      "color": 0
+    },
+    {
+      "id": 1,
+      "name": "Teşin",
+      "color": 1,
+      "endedAt": 274
+    },
+    {
+      "id": 2,
+      "name": "Ilgın",
+      "color": 2
+    },
+    {
+      "id": 3,
+      "name": "Ozra",
+      "color": 3,
+      "endedAt": 473
+    },
+    {
+      "id": 4,
+      "name": "Karaç",
+      "color": 4,
+      "endedAt": 294
+    },
+    {
+      "id": 5,
+      "name": "Sumru",
+      "color": 5
+    },
+    {
+      "id": 6,
+      "name": "Belen",
+      "color": 6
+    },
+    {
+      "id": 7,
+      "name": "Tirse",
+      "color": 1
+    },
+    {
+      "id": 8,
+      "name": "Avlak",
+      "color": 4,
+      "endedAt": 390
+    },
+    {
+      "id": 9,
+      "name": "Mersa",
+      "color": 7
+    },
+    {
+      "id": 10,
+      "name": "Yonca",
+      "color": 4
+    }
+  ],
+  "nodes": [
+    {
+      "id": 0,
+      "people": 0,
+      "parent": null,
+      "generation": 240,
+      "events": [
+        {
+          "type": "split",
+          "from": 0,
+          "to": 5
+        }
+      ],
+      "households": 48,
+      "resources": 104,
+      "interpretation": "Sumru halkını bırakarak yalnızlığın bedeline ödersin.",
+      "law": "lone"
+    },
+    {
+      "id": 1,
+      "people": 5,
+      "parent": null,
+      "generation": 240,
+      "events": [
+        {
+          "type": "split",
+          "from": 0,
+          "to": 5
+        }
+      ],
+      "households": 26,
+      "resources": 104,
+      "interpretation": "Şu an tek başıma yaşarken yalnızlık yasanını seçiyorum.",
+      "law": "lone"
+    },
+    {
+      "id": 2,
+      "people": 2,
+      "parent": null,
+      "generation": 260,
+      "events": [
+        {
+          "type": "split",
+          "from": 2,
+          "to": 6
+        }
+      ],
+      "households": 83,
+      "resources": 161,
+      "interpretation": "Belen halkının kopuşunu izleyerek yalnızlık yasasını seçiyorum ve tek komşumu yaşatmak için üç kaynak ödüldüm.",
+      "law": "lone"
+    },
+    {
+      "id": 3,
+      "people": 6,
+      "parent": null,
+      "generation": 260,
+      "events": [
+        {
+          "type": "split",
+          "from": 2,
+          "to": 6
+        }
+      ],
+      "households": 48,
+      "resources": 161,
+      "interpretation": "Bizi koruyan o artık yok, biz kendimiz kalmışız.",
+      "law": "stranger"
+    },
+    {
+      "id": 4,
+      "people": 0,
+      "parent": 0,
+      "generation": 300,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 2
+        }
+      ],
+      "households": 155,
+      "resources": 12,
+      "interpretation": "Yalnızlık yasa, ilgin ve sumru hanelerini yaşatmak için doğada en fazla bedel ödersiniz.",
+      "law": "lone"
+    },
+    {
+      "id": 5,
+      "people": 2,
+      "parent": 2,
+      "generation": 300,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 0
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 5
+        },
+        {
+          "type": "split",
+          "from": 2,
+          "to": 7
+        }
+      ],
+      "households": 120,
+      "resources": 9,
+      "interpretation": "Sadece komşularımı değil, ölene yakın yabancıları da korumalıyım.",
+      "law": "stranger"
+    },
+    {
+      "id": 6,
+      "people": 5,
+      "parent": 1,
+      "generation": 300,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 2
+        }
+      ],
+      "households": 153,
+      "resources": 19,
+      "interpretation": "Tek başına yaşayışını dayatıp dışarıdakileri yok et,",
+      "law": "lone"
+    },
+    {
+      "id": 7,
+      "people": 7,
+      "parent": 2,
+      "generation": 300,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 0
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 5
+        },
+        {
+          "type": "split",
+          "from": 2,
+          "to": 7
+        }
+      ],
+      "households": 68,
+      "resources": 9,
+      "interpretation": "Yalnız yasayı seçtim ki yalnızlar kalsın.",
+      "law": "lone"
+    },
+    {
+      "id": 8,
+      "people": 2,
+      "parent": 5,
+      "generation": 340,
+      "events": [
+        {
+          "type": "split",
+          "from": 2,
+          "to": 8
+        }
+      ],
+      "households": 63,
+      "resources": 112,
+      "interpretation": "Avlak halkı koptuğu için yalnız yasamızı uygulayıp kendi hanelerimize ödersiniz.",
+      "law": "lone"
+    },
+    {
+      "id": 9,
+      "people": 8,
+      "parent": 5,
+      "generation": 340,
+      "events": [
+        {
+          "type": "split",
+          "from": 2,
+          "to": 8
+        }
+      ],
+      "households": 23,
+      "resources": 112,
+      "interpretation": "İlgin'den koparak Sumru ile yalnız kalanım.",
+      "law": "stranger"
+    },
+    {
+      "id": 10,
+      "people": 0,
+      "parent": 4,
+      "generation": 360,
+      "events": [
+        {
+          "type": "famine"
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 6
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 7
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 6,
+          "households": 21
+        }
+      ],
+      "households": 171,
+      "resources": 8,
+      "interpretation": "Sadece kurtarılmış 21 haneli Belen halkını koruyacağım.",
+      "law": "stranger"
+    },
+    {
+      "id": 11,
+      "people": 2,
+      "parent": 8,
+      "generation": 360,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 5,
+          "households": 116
+        }
+      ],
+      "households": 60,
+      "resources": 7,
+      "interpretation": "Tek başına kalanları kurtarıyorum ama üçlüler ölüyor.",
+      "law": "lone"
+    },
+    {
+      "id": 12,
+      "people": 5,
+      "parent": 6,
+      "generation": 360,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 2,
+          "households": 116
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 8
+        }
+      ],
+      "households": 401,
+      "resources": 48,
+      "interpretation": "Bugün yalnızlık seçtim ve her üç komşu birini yaşatmak için bedel ödüyorum.",
+      "law": "lone"
+    },
+    {
+      "id": 13,
+      "people": 6,
+      "parent": 3,
+      "generation": 360,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 0
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 7
+        },
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 7,
+          "households": 37
+        }
+      ],
+      "households": 17,
+      "resources": 92,
+      "interpretation": "Morva halkının sadece tek komşuyla yaşamaya zorladığı bu yasa, kaynakların bittiği yabancılarımıza ödenmelidir.",
+      "law": "stranger"
+    },
+    {
+      "id": 14,
+      "people": 7,
+      "parent": 7,
+      "generation": 360,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 0
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 6
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 6,
+          "households": 37
+        },
+        {
+          "type": "famine"
+        }
+      ],
+      "households": 26,
+      "resources": 1,
+      "interpretation": "Kurtardıklarımı kurtarırsam bu kıtlık bana ağır gelmiyor.",
+      "law": "stranger"
+    },
+    {
+      "id": 15,
+      "people": 8,
+      "parent": 9,
+      "generation": 360,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 5
+        },
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 5,
+          "households": 22
+        }
+      ],
+      "households": 8,
+      "resources": 74,
+      "interpretation": "Yalnızca dışarıdan gelenleri kurtar, kendi halkım yok.",
+      "law": "lone"
+    },
+    {
+      "id": 16,
+      "people": 2,
+      "parent": 11,
+      "generation": 380,
+      "events": [
+        {
+          "type": "split",
+          "from": 2,
+          "to": 9
+        }
+      ],
+      "households": 53,
+      "resources": 5,
+      "interpretation": "Bizi koruyan kurucu artık yok, biz kendi başımızda kalacağız.",
+      "law": "lone"
+    },
+    {
+      "id": 17,
+      "people": 9,
+      "parent": 11,
+      "generation": 380,
+      "events": [
+        {
+          "type": "split",
+          "from": 2,
+          "to": 9
+        }
+      ],
+      "households": 49,
+      "resources": 5,
+      "interpretation": "İlgın halkı bizi korusun.",
+      "law": "stranger"
+    },
+    {
+      "id": 18,
+      "people": 0,
+      "parent": 10,
+      "generation": 420,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 5,
+          "households": 146
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 9
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 6,
+          "households": 83
+        },
+        {
+          "type": "split",
+          "from": 0,
+          "to": 10
+        }
+      ],
+      "households": 86,
+      "resources": 10,
+      "interpretation": "Bugün Sumru ve Mersa halkını koruyorum ki kendi komşularım ölsün.",
+      "law": "stranger"
+    },
+    {
+      "id": 19,
+      "people": 2,
+      "parent": 16,
+      "generation": 420,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 0,
+          "households": 46
+        },
+        {
+          "type": "famine"
+        }
+      ],
+      "households": 94,
+      "resources": 9,
+      "interpretation": "Kurtardıklarımızın bedeli ödemekten vazgeçtim.",
+      "law": "stranger"
+    },
+    {
+      "id": 20,
+      "people": 5,
+      "parent": 12,
+      "generation": 420,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 0,
+          "households": 146
+        },
+        {
+          "type": "famine"
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 9
+        }
+      ],
+      "households": 586,
+      "resources": 42,
+      "interpretation": "Bugün yalnız yasanla ödeyemedim çünkü kıtlık çektim.",
+      "law": "crowd"
+    },
+    {
+      "id": 21,
+      "people": 6,
+      "parent": 13,
+      "generation": 420,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 0,
+          "households": 83
+        },
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 0,
+          "households": 83
+        }
+      ],
+      "households": 28,
+      "resources": 91,
+      "interpretation": "Bugün Morva halkının kurtardığı hanelerim için yabancılara ödemeyi seçiyorum.",
+      "law": "stranger"
+    },
+    {
+      "id": 22,
+      "people": 7,
+      "parent": 14,
+      "generation": 420,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 0,
+          "households": 15
+        }
+      ],
+      "households": 21,
+      "resources": 0,
+      "interpretation": "Düşmanı yenenler, düşmana ölenlere bedel ödemeden kurtarır.",
+      "law": "stranger"
+    },
+    {
+      "id": 23,
+      "people": 9,
+      "parent": 17,
+      "generation": 420,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 0
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 0,
+          "households": 80
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 5
+        },
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 0,
+          "households": 71
+        }
+      ],
+      "households": 59,
+      "resources": 139,
+      "interpretation": "Bugün Morva halkını ve Sumru halkını kurtarmam gerekiyor.",
+      "law": "stranger"
+    },
+    {
+      "id": 24,
+      "people": 10,
+      "parent": 10,
+      "generation": 420,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 5,
+          "households": 146
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 9
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 6,
+          "households": 83
+        },
+        {
+          "type": "split",
+          "from": 0,
+          "to": 10
+        }
+      ],
+      "households": 34,
+      "resources": 10,
+      "interpretation": "Bugün yegane dostunuza üç bedel ödeyin.",
+      "law": "lone"
+    },
+    {
+      "id": 25,
+      "people": 0,
+      "parent": 18,
+      "generation": 480,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 9,
+          "households": 320
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 9,
+          "households": 433
+        }
+      ],
+      "households": 95,
+      "resources": 20,
+      "interpretation": "Bugün sadece komşuların kurtuluşunu ve kendi hanesinin azlığına odaklanıyorum.",
+      "law": "stranger"
+    },
+    {
+      "id": 26,
+      "people": 2,
+      "parent": 19,
+      "generation": 480,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 0,
+          "households": 62
+        },
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 5,
+          "households": 136
+        }
+      ],
+      "households": 6,
+      "resources": 68,
+      "interpretation": "Bugün Morva ve Sumru halklarını kurtardım ama kendimi çok yormuşum.",
+      "law": "stranger"
+    },
+    {
+      "id": 27,
+      "people": 5,
+      "parent": 20,
+      "generation": 480,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 2,
+          "households": 136
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 6
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 7
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 10
+        }
+      ],
+      "households": 759,
+      "resources": 56,
+      "interpretation": "Belen ve Tirse halklarını da kurtarıyorsam bir yasa seçmeliyim.",
+      "law": "stranger"
+    },
+    {
+      "id": 28,
+      "people": 6,
+      "parent": 21,
+      "generation": 480,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 5
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 10
+        },
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 10,
+          "households": 64
+        }
+      ],
+      "households": 43,
+      "resources": 121,
+      "interpretation": "Yalnızca komşularını yaşattım, yabancıları kendime kattım.",
+      "law": "stranger"
+    },
+    {
+      "id": 29,
+      "people": 7,
+      "parent": 22,
+      "generation": 480,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 5
+        },
+        {
+          "type": "famine"
+        }
+      ],
+      "households": 36,
+      "resources": 0,
+      "interpretation": "Kırkımda yalnızlığın bedeli ağır geliyor.",
+      "law": "stranger"
+    },
+    {
+      "id": 30,
+      "people": 9,
+      "parent": 23,
+      "generation": 480,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 0,
+          "households": 320
+        },
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 0,
+          "households": 433
+        }
+      ],
+      "households": 41,
+      "resources": 23,
+      "interpretation": "Bugün bana ölenler değil yaşayanları kurtarmamı söylüyor.",
+      "law": "stranger"
+    },
+    {
+      "id": 31,
+      "people": 10,
+      "parent": 24,
+      "generation": 480,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 5
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 6
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 6,
+          "households": 64
+        }
+      ],
+      "households": 78,
+      "resources": 11,
+      "interpretation": "Bugün Sumru ve Belen halklarını kurtardığımı söyle, yalnızlık yasa getiriyorum.",
+      "law": "lone"
+    }
+  ]
+}

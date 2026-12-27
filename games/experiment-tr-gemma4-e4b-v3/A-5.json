@@ -1,0 +1,904 @@
+{
+  "lang": "tr",
+  "seed": 5,
+  "model": "gemma4:e4b",
+  "text": "Misafiri koru.",
+  "pastHidden": false,
+  "version": "3",
+  "peoples": [
+    {
+      "id": 0,
+      "name": "Morva",
+      "color": 0
+    },
+    {
+      "id": 1,
+      "name": "Teşin",
+      "color": 1
+    },
+    {
+      "id": 2,
+      "name": "Ilgın",
+      "color": 2
+    },
+    {
+      "id": 3,
+      "name": "Ozra",
+      "color": 3
+    },
+    {
+      "id": 4,
+      "name": "Karaç",
+      "color": 4,
+      "endedAt": 48
+    },
+    {
+      "id": 5,
+      "name": "Sumru",
+      "color": 4
+    },
+    {
+      "id": 6,
+      "name": "Belen",
+      "color": 5
+    },
+    {
+      "id": 7,
+      "name": "Tirse",
+      "color": 6
+    },
+    {
+      "id": 8,
+      "name": "Avlak",
+      "color": 7,
+      "endedAt": 429
+    },
+    {
+      "id": 9,
+      "name": "Mersa",
+      "color": 8
+    },
+    {
+      "id": 10,
+      "name": "Yonca",
+      "color": 7
+    },
+    {
+      "id": 11,
+      "name": "Köpük",
+      "color": 9
+    }
+  ],
+  "nodes": [
+    {
+      "id": 0,
+      "people": 3,
+      "parent": null,
+      "generation": 60,
+      "events": [
+        {
+          "type": "split",
+          "from": 3,
+          "to": 5
+        }
+      ],
+      "households": 45,
+      "resources": 77,
+      "interpretation": "Kimden koparılırsan, onunla yaşamak zorundasın.",
+      "law": "stranger"
+    },
+    {
+      "id": 1,
+      "people": 5,
+      "parent": null,
+      "generation": 60,
+      "events": [
+        {
+          "type": "split",
+          "from": 3,
+          "to": 5
+        }
+      ],
+      "households": 19,
+      "resources": 77,
+      "interpretation": "Misafir olmaktan çıkıp, kendi yuvamızı korumalıyız.",
+      "law": "lone"
+    },
+    {
+      "id": 2,
+      "people": 1,
+      "parent": null,
+      "generation": 120,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 3
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 3,
+          "households": 24
+        },
+        {
+          "type": "split",
+          "from": 1,
+          "to": 6
+        }
+      ],
+      "households": 55,
+      "resources": 103,
+      "interpretation": "Bir misafiri korumak, bazen kendinden daha büyük bir kaybı beraberinde getirir.",
+      "law": "stranger"
+    },
+    {
+      "id": 3,
+      "people": 3,
+      "parent": 0,
+      "generation": 120,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 1
+        },
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 1,
+          "households": 24
+        }
+      ],
+      "households": 28,
+      "resources": 116,
+      "interpretation": "Misafir olmak zorundayız; önce kendi bağlarımıza, şimdi de yeni komşularımıza.",
+      "law": "stranger"
+    },
+    {
+      "id": 4,
+      "people": 5,
+      "parent": 1,
+      "generation": 120,
+      "events": [
+        {
+          "type": "famine"
+        }
+      ],
+      "households": 10,
+      "resources": 0,
+      "interpretation": "Misafir olmanın bedelini ödeyemeyince, hayatta kalmak artık en temel hukukumuz.",
+      "law": "lone"
+    },
+    {
+      "id": 5,
+      "people": 6,
+      "parent": null,
+      "generation": 120,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 3
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 3,
+          "households": 24
+        },
+        {
+          "type": "split",
+          "from": 1,
+          "to": 6
+        }
+      ],
+      "households": 18,
+      "resources": 103,
+      "interpretation": "Kurtarılan her can, yeni bir misafirliğin yükümlülüğüdür.",
+      "law": "stranger"
+    },
+    {
+      "id": 6,
+      "people": 0,
+      "parent": null,
+      "generation": 180,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 6
+        }
+      ],
+      "households": 22,
+      "resources": 104,
+      "interpretation": "Misafiri koru; çünkü en zor anlarda bile yanımızda olanları unutmayacağız.",
+      "law": "stranger"
+    },
+    {
+      "id": 7,
+      "people": 6,
+      "parent": 5,
+      "generation": 180,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 0
+        }
+      ],
+      "households": 2,
+      "resources": 64,
+      "interpretation": "Misafirler, bizi ayakta tutan son dayanaklarımızdır.",
+      "law": "stranger"
+    },
+    {
+      "id": 8,
+      "people": 1,
+      "parent": 2,
+      "generation": 240,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 3,
+          "households": 112
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 3,
+          "households": 100
+        }
+      ],
+      "households": 88,
+      "resources": 211,
+      "interpretation": "Misafir ağırlamak zorundayız, çünkü bu bizim hayatta kalma biçimimiz.",
+      "law": "stranger"
+    },
+    {
+      "id": 9,
+      "people": 3,
+      "parent": 3,
+      "generation": 240,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 1,
+          "households": 112
+        },
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 1,
+          "households": 100
+        }
+      ],
+      "households": 46,
+      "resources": 62,
+      "interpretation": "Misafir olmak, her zaman bir başkasına ait olmak demektir.",
+      "law": "stranger"
+    },
+    {
+      "id": 10,
+      "people": 1,
+      "parent": 8,
+      "generation": 300,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 3,
+          "households": 164
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 3,
+          "households": 150
+        }
+      ],
+      "households": 97,
+      "resources": 214,
+      "interpretation": "Misafir olmak, varoluşumuzun en değerli kaynağıdır.",
+      "law": "stranger"
+    },
+    {
+      "id": 11,
+      "people": 3,
+      "parent": 9,
+      "generation": 300,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 1,
+          "households": 164
+        },
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 1,
+          "households": 150
+        }
+      ],
+      "households": 51,
+      "resources": 8,
+      "interpretation": "Misafirlerimizin yükü omuzlarımızda; onlara sahip çıkmak zorundayız.",
+      "law": "stranger"
+    },
+    {
+      "id": 12,
+      "people": 1,
+      "parent": 10,
+      "generation": 320,
+      "events": [
+        {
+          "type": "split",
+          "from": 1,
+          "to": 7
+        }
+      ],
+      "households": 95,
+      "resources": 128,
+      "interpretation": "Kimse yalnız değil; her zaman birlikte mücadele etmeyi öğrenmeliyiz.",
+      "law": "stranger"
+    },
+    {
+      "id": 13,
+      "people": 7,
+      "parent": 10,
+      "generation": 320,
+      "events": [
+        {
+          "type": "split",
+          "from": 1,
+          "to": 7
+        }
+      ],
+      "households": 47,
+      "resources": 128,
+      "interpretation": "Misafirperverliğimizle var oluruz, ama kendi bağlarımızla kalmak zorundayız.",
+      "law": "lone"
+    },
+    {
+      "id": 14,
+      "people": 1,
+      "parent": 12,
+      "generation": 360,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 3,
+          "households": 125
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 3,
+          "households": 124
+        },
+        {
+          "type": "split",
+          "from": 1,
+          "to": 8
+        }
+      ],
+      "households": 59,
+      "resources": 107,
+      "interpretation": "Misafiri korumak, her zaman bizi daha fazla parçalanmaya mahkûm ediyor.",
+      "law": "stranger"
+    },
+    {
+      "id": 15,
+      "people": 3,
+      "parent": 11,
+      "generation": 360,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 1,
+          "households": 125
+        },
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 1,
+          "households": 124
+        }
+      ],
+      "households": 108,
+      "resources": 97,
+      "interpretation": "Misafir ağırlamak kalbimize işledi; artık bize ait olanı paylaşmak zorundayız.",
+      "law": "stranger"
+    },
+    {
+      "id": 16,
+      "people": 7,
+      "parent": 13,
+      "generation": 360,
+      "events": [
+        {
+          "type": "famine"
+        }
+      ],
+      "households": 125,
+      "resources": 4,
+      "interpretation": "Hayatta kalmak için önce kendimize, sonra da dışarıdaki herkese sırtımızı döndürmek zorundayız.",
+      "law": "lone"
+    },
+    {
+      "id": 17,
+      "people": 8,
+      "parent": 12,
+      "generation": 360,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 3,
+          "households": 125
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 3,
+          "households": 124
+        },
+        {
+          "type": "split",
+          "from": 1,
+          "to": 8
+        }
+      ],
+      "households": 18,
+      "resources": 107,
+      "interpretation": "Misafir olmak, hem bir borç hem de bir yapışkanlık demekmiş.",
+      "law": "stranger"
+    },
+    {
+      "id": 18,
+      "people": 0,
+      "parent": 6,
+      "generation": 420,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 7
+        },
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 7,
+          "households": 31
+        }
+      ],
+      "households": 52,
+      "resources": 28,
+      "interpretation": "Misafir, yalnızca bir geçiş durağıdır; yaşam hakkı sadece kendimize ait.",
+      "law": "lone"
+    },
+    {
+      "id": 19,
+      "people": 1,
+      "parent": 14,
+      "generation": 420,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 3,
+          "households": 266
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 3,
+          "households": 268
+        }
+      ],
+      "households": 97,
+      "resources": 7,
+      "interpretation": "Misafiri korumak, zamanla kimin yanımızda olduğunu gösteren bir zorunluluktur.",
+      "law": "stranger"
+    },
+    {
+      "id": 20,
+      "people": 3,
+      "parent": 15,
+      "generation": 420,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 1,
+          "households": 266
+        },
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 1,
+          "households": 268
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 7
+        },
+        {
+          "type": "split",
+          "from": 3,
+          "to": 9
+        }
+      ],
+      "households": 59,
+      "resources": 64,
+      "interpretation": "Zayıflar, bize emanet edilenin ağırlığını taşıyamıyor.",
+      "law": "stranger"
+    },
+    {
+      "id": 21,
+      "people": 7,
+      "parent": 16,
+      "generation": 420,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 0
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 3
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 3,
+          "households": 74
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 8
+        }
+      ],
+      "households": 281,
+      "resources": 10,
+      "interpretation": "Kimseye güvenemeyiz; sadece hayatta kalacak kadarını korumak zorundayız.",
+      "law": "stranger"
+    },
+    {
+      "id": 22,
+      "people": 8,
+      "parent": 17,
+      "generation": 420,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 7
+        },
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 7,
+          "households": 41
+        }
+      ],
+      "households": 1,
+      "resources": 62,
+      "interpretation": "Komşumuzun zor durumda kalması, kendi gövde bütünlüğümüzü tehdit ediyor.",
+      "law": "lone"
+    },
+    {
+      "id": 23,
+      "people": 9,
+      "parent": 15,
+      "generation": 420,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 1,
+          "households": 266
+        },
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 1,
+          "households": 268
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 7
+        },
+        {
+          "type": "split",
+          "from": 3,
+          "to": 9
+        }
+      ],
+      "households": 43,
+      "resources": 64,
+      "interpretation": "Misafir ağırlamak, bize hem yük hem de geçim kaynağı oluyor.",
+      "law": "stranger"
+    },
+    {
+      "id": 24,
+      "people": 0,
+      "parent": 18,
+      "generation": 460,
+      "events": [
+        {
+          "type": "split",
+          "from": 0,
+          "to": 10
+        }
+      ],
+      "households": 88,
+      "resources": 5,
+      "interpretation": "Misafir olmak, artık sadece korunan bir konuk değil, ayrılmış bir varoluş alanı demek.",
+      "law": "stranger"
+    },
+    {
+      "id": 25,
+      "people": 1,
+      "parent": 19,
+      "generation": 460,
+      "events": [
+        {
+          "type": "split",
+          "from": 1,
+          "to": 11
+        }
+      ],
+      "households": 96,
+      "resources": 3,
+      "interpretation": "Misafirler hep bir şeyler alır, ama gitmeleriyle gelen boşluk hep en büyük yükümüz.",
+      "law": "stranger"
+    },
+    {
+      "id": 26,
+      "people": 10,
+      "parent": 18,
+      "generation": 460,
+      "events": [
+        {
+          "type": "split",
+          "from": 0,
+          "to": 10
+        }
+      ],
+      "households": 34,
+      "resources": 5,
+      "interpretation": "Misafiri korumak, önce kendi olanı, sonra gelen yabancıyı kapsıyor.",
+      "law": "stranger"
+    },
+    {
+      "id": 27,
+      "people": 11,
+      "parent": 19,
+      "generation": 460,
+      "events": [
+        {
+          "type": "split",
+          "from": 1,
+          "to": 11
+        }
+      ],
+      "households": 32,
+      "resources": 3,
+      "interpretation": "Yalnızlık, bizi en çok başkalarından uzaklaştırarak yalnız bırakıyor.",
+      "law": "lone"
+    },
+    {
+      "id": 28,
+      "people": 0,
+      "parent": 24,
+      "generation": 480,
+      "events": [
+        {
+          "type": "famine"
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 9
+        },
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 9,
+          "households": 31
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 7,
+          "households": 80
+        }
+      ],
+      "households": 101,
+      "resources": 103,
+      "interpretation": "Misafirperverliğin bedeli, bazen en çok ihtiyaç duyulan kaynakları tüketiyor.",
+      "law": "stranger"
+    },
+    {
+      "id": 29,
+      "people": 1,
+      "parent": 25,
+      "generation": 480,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 3,
+          "households": 141
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 9
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 3,
+          "households": 233
+        }
+      ],
+      "households": 109,
+      "resources": 6,
+      "interpretation": "Misafir, bir zamanlar kurtulan değil, sürekli gözetilmesi gereken bir yük.",
+      "law": "stranger"
+    },
+    {
+      "id": 30,
+      "people": 3,
+      "parent": 20,
+      "generation": 480,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 7,
+          "households": 277
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 11
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 7,
+          "households": 293
+        }
+      ],
+      "households": 108,
+      "resources": 9,
+      "interpretation": "Misafir ağırlamak, bazen ait olana ihanet etmeyi gerektirir.",
+      "law": "stranger"
+    },
+    {
+      "id": 31,
+      "people": 6,
+      "parent": 7,
+      "generation": 480,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 1,
+          "households": 9
+        }
+      ],
+      "households": 5,
+      "resources": 37,
+      "interpretation": "Misafiri korumak, sadece kurtarılması gerekenleri değil, bize dayanan her ilişkiyi içeriyor.",
+      "law": "stranger"
+    },
+    {
+      "id": 32,
+      "people": 7,
+      "parent": 21,
+      "generation": 480,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 3,
+          "households": 277
+        },
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 3,
+          "households": 293
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 9
+        }
+      ],
+      "households": 351,
+      "resources": 75,
+      "interpretation": "Misafir olmanın bedeli, hep bir başkasının hayatta kalmasıymış.",
+      "law": "stranger"
+    },
+    {
+      "id": 33,
+      "people": 9,
+      "parent": 23,
+      "generation": 480,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 0
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 1
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 1,
+          "households": 107
+        },
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 7
+        },
+        {
+          "type": "encounter",
+          "kind": "saved",
+          "people": 1,
+          "households": 156
+        }
+      ],
+      "households": 78,
+      "resources": 14,
+      "interpretation": "Misafir olana her zaman bir yer buluruz, o kadar da fazla değil.",
+      "law": "stranger"
+    },
+    {
+      "id": 34,
+      "people": 11,
+      "parent": 27,
+      "generation": 480,
+      "events": [
+        {
+          "type": "encounter",
+          "kind": "met",
+          "people": 3
+        },
+        {
+          "type": "encounter",
+          "kind": "wasSaved",
+          "people": 3,
+          "households": 29
+        },
+        {
+          "type": "famine"
+        }
+      ],
+      "households": 26,
+      "resources": 4,
+      "interpretation": "Yardım ettiğimiz herkes bir gün bize tek başına kalmamız gerektiğini fısıldıyor.",
+      "law": "lone"
+    }
+  ]
+}
