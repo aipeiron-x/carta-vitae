@@ -26,7 +26,7 @@ function show(game: Game) {
       const words = node.unanswered ? `(${ui.unanswered})` : same ? `(${ui.same})` : `“${node.interpretation}”`;
       console.log(prefix + (forks ? (isLast ? "└─ " : "├─ ") : "") +
         `${paint(node.people, name(node.people))} · ${ui.generation(node.generation)} · ${ui.households(node.households)} · ${events}`);
-      console.log(`${inner}   ${words} → ${node.law ? language.laws[node.law] : language.noLaw}`);
+      console.log(`${inner}   ${words} → ${node.law ? ui.lawNames[node.law] : language.noLaw}`);
       draw(node.id, inner);
       const { endedAt } = game.peoples[node.people];
       if (endedAt !== undefined && game.nodes.findLast((n) => n.people === node.people) === node)

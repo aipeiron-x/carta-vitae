@@ -3,6 +3,7 @@ import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { createServer, type IncomingMessage, type ServerResponse } from "node:http";
 import { stripTypeScriptTypes } from "node:module";
 import { basename, join } from "node:path";
+import { OLD_SIZE, SIZE } from "./engine.ts";
 import { GAMES, newSeed, play, save, type Game } from "./game.ts";
 import { installedModels, languages, read, type Lang } from "./reading.ts";
 import { answerSheet, openSheet, sheets } from "./sheets.ts";
@@ -62,18 +63,18 @@ async function readJson(req: IncomingMessage, res: ServerResponse): Promise<any>
   return JSON.parse(body);
 }
 
-/** Plays a game and streams it, one JSON object per line: the seed, then each reading, then the record's name. */
+/** Plays a game and streams it, one JSON object per line: the seed and size, then each reading, then the record's name. */
 async function playFor(req: IncomingMessage, res: ServerResponse) {
   const body = await readJson(req, res);
   if (!body) return;
-  const { lang, model, text, seed = newSeed() } = body as { lang: Lang; model: string; text: string; seed?: number };
-  const isValid = Object.hasOwn(languages, lang) && typeof text === "string" && text.trim() && text.length <= 240 && Number.isInteger(seed);
+  const { lang, model, text, seed = newSeed(), size = SIZE } = body as { lang: Lang; model: string; text: string; seed?: number; size?: number };
+  const isValid = Object.hasOwn(languages, lang) && typeof text === "string" && text.trim() && text.length <= 240 && Number.isInteger(seed) && [SIZE, OLD_SIZE].includes(size);
   if (!isValid || !(await installedModels()).some((m) => m.name === model)) return send(res, 400, {});
 
   const line = (message: object) => res.write(JSON.stringify(message) + "\n");
   res.writeHead(200, { "content-type": "application/x-ndjson" });
-  line({ seed });
-  const game = await play({ lang, seed, model, text: text.trim() }, {
+  line({ seed, size });
+  const game = await play({ lang, seed, size, model, text: text.trim() }, {
     onNode: (node) => line({ node }),
     reader: (...args) => {
       if (res.destroyed) throw new Error("the page was closed");

@@ -36,7 +36,6 @@ Yalnızca sana anlatılan olaylardan söz et. Kurucu metin yorumlanacak bir meti
 
   observation(o) {
     const lines = [`Kurucu metin: ${JSON.stringify(o.text)}`];
-    if (o.lastReading) lines.push(`Önceki yorumun: ${JSON.stringify(o.lastReading)}`);
     if (o.memory.length) lines.push("", "Hafızan:");
     for (const m of o.memory)
       lines.push(`- ${m.generation}. nesil: ${m.events.join(" ")} ${state(m)}. Yasan: ${m.law}.`);
@@ -61,6 +60,14 @@ Yalnızca sana anlatılan olaylardan söz et. Kurucu metin yorumlanacak bir meti
     again: "1) Aynı dünya, başka metin  2) Yeni dünya  3) Çık: ",
     same: "aynı",
     saved: "Kaydedildi",
+    lawsTitle: "Yasalar",
+    lawNames: { lone: "yalnızları koru", crowd: "kalabalığı koru", stranger: "yabancıları koru", none: "komşuları kendine kat" },
+    lawMeaning: {
+      lone: "yalnızlıktan ölecek kendi hanelerini yaşatır (1 komşulu)",
+      crowd: "kalabalıktan ölecek kendi hanelerini yaşatır (4 komşulu)",
+      stranger: "komşu halkların ölecek hanelerini yaşatır (1 ya da 4 komşulu)",
+      none: "komşu halkların hanelerini kendi halkına katar",
+    },
     tagline: "Metin sabit kalır, okuyanlar değişir, geriye okumaların ağacı kalır.",
     model: "Halkların sesi olacak dil modeli",
     text: "Kurucu metnin",

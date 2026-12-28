@@ -7,7 +7,7 @@ export type Lang = "tr" | "en";
 
 export interface State { households: number; resources: number }
 
-/** What a people remembers of a reading. The words are left out: only the last ones are handed down, see lastReading. */
+/** What a people remembers of a reading. Its old words are left out, so that it returns to the text itself. */
 export interface Memory extends State {
   generation: number;
   events: string[];
@@ -17,7 +17,6 @@ export interface Memory extends State {
 /** Everything a people sees, with names and laws already in the game's language. */
 export interface Observation {
   text: string;
-  lastReading: string; // the interpretation handed down to it, empty if there is none
   memory: Memory[];
   generation: number;
   events: string[];
@@ -37,6 +36,8 @@ export interface Language {
     generation(n: number): string; households(n: number): string; ended(n: number): string;
     neverRead: string; unanswered: string; again: string; same: string; saved: string;
     // the screen
+    // The player sees these names. The model sees `laws`, so changing these does not touch the game.
+    lawsTitle: string; lawNames: Record<Law, string>; lawMeaning: Record<Law, string>;
     tagline: string; model: string; text: string; hint: string; example: string; build: string; records: string;
     sameWorldNote: string; peoples(n: number): string; map: string; branch: string; nobodyYet: string; now: string;
     finished: string; broken: string; sameWorld: string; newWorld: string; earlier: string; root: string;

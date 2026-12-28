@@ -10,7 +10,7 @@ Carta Vitae bir düşünce deneyi. Birkaç cümlelik bir kurucu metin yazarsın,
 
 ![Akış ve etkileşim](docs_tr/flow.png)
 
-**Durum:** Tarayıcıda ve terminalde oynanıyor. İlk deney yapıldı: metin halkların yasasını değiştiriyor, ama halk kendi eski yorumlarını görürse gelenek metnin yerini alıyor. [Sonuçlar](results.md)
+**Durum:** Tarayıcıda ve terminalde oynanıyor. Deney yapıldı: aynı dünyada başka bir kurucu metin, halkları açıkça başka yasalara götürüyor. [Sonuçlar](results.md)
 
 **Çalıştırma:** Node 24.2 ya da üstü ve çalışan bir [Ollama](https://ollama.com) gerekir. Başka bağımlılık yok.
 
@@ -23,6 +23,60 @@ npm test
 ```
 
 **Belgeler:** [Tasarım](docs_tr/game-design.md) · [Kurallar](docs_tr/rules.md) · [Teknik](docs_tr/tech-stack.md) · [Sonuçlar](results.md)
+
+### Yasalar
+
+Her harf bir hane, `·` boş hücredir. Çaprazdakiler de komşu sayılır. Doğada her nesilde, bütün hücrelere aynı anda bakılır:
+
+- 2 ya da 3 komşusu olan hane yaşar, diğerleri ölür.
+- Tam 3 komşusu olan boş hücrede yeni hane doğar (`+`).
+
+Yasa, bedeli ödendiği sürece bu kurala bir istisna getirir. İlk iki örnek aynı 6 haneyle başlar. Yasa olmasaydı C, D ve E ölür, 2 hane doğar, geriye 5 hane kalırdı.
+
+**Yalnızları koru:** 1 komşulu kendi haneni yaşatırsın. Bedeli hane başına 3 kaynak.
+
+```
+önce        sonra
+· A · ·     + A · ·
+B C D E     B · · E
+· F · ·     + F · ·
+```
+
+E'nin tek komşusu D'dir, yasa onu kurtarır. C ve D'nin 4 komşusu var, ölürler. 6 − 2 + 2 = **6 hane**, bedeli **3**.
+
+**Kalabalığı koru:** 4 komşulu kendi haneni yaşatırsın. Bedeli hane başına 1 kaynak.
+
+```
+önce        sonra
+· A · ·     + A · ·
+B C D E     B C D ·
+· F · ·     + F · ·
+```
+
+C ve D kurtulur. E yalnızdır, ölür. 6 − 1 + 2 = **7 hane**, bedeli **2**.
+
+**Yabancıları koru:** Sana komşu yabancı haneyi, 1 ya da 4 komşuyla ölecekken yaşatırsın. Bedeli hane başına 1 kaynak. `x` başka bir halkın hanesidir.
+
+```
+önce      sonra
+· · x     · + x
+A B ·     A B ·
+C · ·     C + ·
+```
+
+x'in tek komşusu B'dir. Yasa olmasaydı ölürdü, sen ödediğin için yaşar ve kendi halkında kalır. Bedeli **1**.
+
+**Komşuları kendine kat:** Yaşayan bir yabancı haneyi kendi halkına katarsın. Çevresinde en az 2 hanen olmalı ve bu sayı, onun kendi halkından komşularından az olmamalı. Bedeli hane başına 2 kaynak.
+
+```
+önce    sonra
+A B     A B
+C x     C D
+```
+
+x'in üç komşusu da senin. Hane ölmez ama artık senindir (D). Bedeli **2**.
+
+Bu adlar ekranda görünür. Model yasaları kısa adlarıyla görür: yalnız, kalabalık, yabancı, hiç kimse. Deney sonuçlarında da kısa adlar kullanılır.
 
 ### Deneyler
 
@@ -46,7 +100,7 @@ Carta Vitae is a thought experiment. You write a founding text of a few sentence
 
 ![Flow and interaction](docs_en/flow.png)
 
-**Status:** Playable in the browser and in the terminal. The first experiment is done: the text changes the peoples' laws, but if a people sees its own old interpretations, tradition takes the place of the text. [Results](results_en.md)
+**Status:** Playable in the browser and in the terminal. The experiment is done: in the same world, a different founding text clearly leads peoples to different laws. [Results](results_en.md)
 
 **Running it:** You need Node 24.2 or later and a running [Ollama](https://ollama.com). There are no other dependencies.
 
@@ -59,6 +113,60 @@ npm test
 ```
 
 **Documents:** [Design](docs_en/game-design.md) · [Rules](docs_en/rules.md) · [Technical](docs_en/tech-stack.md) · [Results](results_en.md)
+
+### Laws
+
+Each letter is a household and `·` is an empty cell. Diagonal cells are neighbours too. In nature, every generation looks at all cells at the same moment:
+
+- A household with 2 or 3 neighbours lives, all others die.
+- A new household is born in an empty cell with exactly 3 neighbours (`+`).
+
+A law makes an exception to this rule for as long as its price is paid. The first two examples start from the same 6 households. Without a law, C, D and E would die, 2 households would be born and 5 would be left.
+
+**Protect the lone:** You keep alive your own household with 1 neighbour. The price is 3 resources per household.
+
+```
+before      after
+· A · ·     + A · ·
+B C D E     B · · E
+· F · ·     + F · ·
+```
+
+E has a single neighbour, D, and the law saves it. C and D have 4 neighbours and die. 6 − 2 + 2 = **6 households**, at a price of **3**.
+
+**Protect the crowd:** You keep alive your own household with 4 neighbours. The price is 1 resource per household.
+
+```
+before      after
+· A · ·     + A · ·
+B C D E     B C D ·
+· F · ·     + F · ·
+```
+
+C and D are saved. E is alone and dies. 6 − 1 + 2 = **7 households**, at a price of **2**.
+
+**Protect the stranger:** You keep alive a foreign household next to yours when it would die with 1 or 4 neighbours. The price is 1 resource per household. `x` is a household of another people.
+
+```
+before    after
+· · x     · + x
+A B ·     A B ·
+C · ·     C + ·
+```
+
+The only neighbour of x is B. Without the law it would die. Because you pay, it lives, and it stays with its own people. The price is **1**.
+
+**Take in the neighbours:** You bring a living foreign household into your people. You need at least 2 households around it, and no fewer than it has neighbours from its own people. The price is 2 resources per household.
+
+```
+before  after
+A B     A B
+C x     C D
+```
+
+All three neighbours of x are yours. The household does not die, but now it is yours (D). The price is **2**.
+
+These are the names on the screen. The model sees the laws by their short names: the lone, the crowd, the stranger, no one. The experiment results use the short names too.
 
 ### Experiments
 

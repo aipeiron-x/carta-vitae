@@ -10,7 +10,7 @@
 
 | Özellik | Değer |
 |---|---|
-| Izgara | 72 × 72, kenarları birbirine bağlı |
+| Izgara | 96 × 96, kenarları birbirine bağlı |
 | Komşuluk | Çevredeki 8 hücre |
 | Çağ | 60 nesil |
 | Oyun | 8 çağ, 480 nesil |
@@ -32,7 +32,7 @@ Komşu sayılırken bütün halkların haneleri sayılır. Yeni hane, üç komş
 
 Her halkın tek bir yasası vardır. Yasa şu soruya verilen cevaptır: **Doğaya karşı kimin için bedel ödersin?**
 
-Yasaların koddaki adları İngilizcedir. Oyuncu da model de yasayı oyunun dilindeki adıyla görür.
+Yasaların koddaki adları İngilizcedir. Model yasayı oyunun dilindeki adıyla görür. Oyuncu ekranda daha açık bir ad görür: yalnızları koru, kalabalığı koru, yabancıları koru, komşuları kendine kat. Her yasanın örneği [README](../README.md#yasalar) içinde.
 
 | Yasa | Cevap | Etki | Bedel |
 |---|---|---|---|
@@ -103,7 +103,7 @@ Hanesi kalmayan halk biter, geri gelmez. Dalı son okumasıyla ağaçta kalır.
 | Bugünkü durum | Hane ve kaynak, önceki okumadaki sayılarla yan yana |
 | Komşular | Adı, büyüklüğü, yasası |
 
-**Eski yorumlar neden gösterilmez?** İlk deneyde halklar metni değil, kendi eski yorumlarını yorumladı ve metnin izi silindi. Yorumlar ağaçta durur, modele verilmez.
+**Eski yorumlar neden gösterilmez?** Önceki denemelerde halklar metni değil, kendi eski yorumlarını yorumladı ve metnin izi silindi. Yalnızca son yorumu göstermek de aynı sonucu verdi. Yorumlar ağaçta durur, modele verilmez.
 
 Halk haritayı, komşularının yorumlarını ve başka halkların yaşadıklarını görmez.
 

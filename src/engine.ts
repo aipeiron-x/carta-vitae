@@ -32,8 +32,8 @@ interface EraCounts {
   saved: Record<number, number>;
 }
 
-export const N = 72;
-export const CELLS = N * N;
+export const SIZE = 96; // the world is SIZE x SIZE cells
+export const OLD_SIZE = 72; // records without a size come from this world
 export const ERA = 60;
 export const LAST_GENERATION = 8 * ERA;
 export const NAMES = ["Morva", "Teşin", "Ilgın", "Ozra", "Karaç", "Sumru", "Belen", "Tirse",
@@ -45,21 +45,16 @@ export const PRICE: Record<Law, number> = { lone: 3, crowd: 1, stranger: 1, none
 const SPLIT_CHECK = 20;
 const MAX_PEOPLES = 10;
 
-const at = (x: number, y: number) => ((y + N) % N) * N + ((x + N) % N);
-const around = (cell: number, radius: number) => {
+const around = (cell: number, radius: number, size: number) => {
   const cells: number[] = [];
+  const x = cell % size, y = Math.floor(cell / size);
   for (let dy = -radius; dy <= radius; dy++)
     for (let dx = -radius; dx <= radius; dx++)
-      if (dx || dy) cells.push(at((cell % N) + dx, Math.floor(cell / N) + dy));
+      if (dx || dy) cells.push(((y + dy + size) % size) * size + ((x + dx + size) % size));
   return cells;
 };
-const NEIGHBOURS = Array.from({ length: CELLS }, (_, cell) => around(cell, 1));
+const neighbourCells: Record<number, number[][]> = {}; // by size, worked out once
 
-const distance = (a: number, b: number) => {
-  const dx = Math.abs((a % N) - (b % N));
-  const dy = Math.abs(Math.floor(a / N) - Math.floor(b / N));
-  return Math.hypot(Math.min(dx, N - dx), Math.min(dy, N - dy));
-};
 const newEra = (): EraCounts => ({ paid: 0, unpaid: 0, contacts: {}, taken: {}, saved: {} });
 /** Of several encounters of the same kind, only the largest is told. First meetings are all told. */
 const isStrongest = (event: GameEvent, all: GameEvent[]) =>
@@ -70,26 +65,35 @@ const add = (counts: Record<number, number>, key: number) => { counts[key] = (co
 
 export class Engine {
   generation = 0;
-  owner = new Int16Array(CELLS).fill(-1); // people id, or -1 for an empty cell
-  fertility = new Float64Array(CELLS).fill(0.04); // what the land can hold
-  land = new Float64Array(CELLS); // what it holds now
+  readonly size: number;
+  readonly cells: number;
+  owner: Int16Array; // people id, or -1 for an empty cell
+  fertility: Float64Array; // what the land can hold
+  land: Float64Array; // what it holds now
   peoples: People[] = [];
   private randomState: number;
+  private near: number[][]; // the 8 cells around each cell
 
-  constructor(seed: number) {
+  constructor(seed: number, size = SIZE) {
+    this.size = size;
+    this.cells = size * size;
+    this.owner = new Int16Array(this.cells).fill(-1);
+    this.fertility = new Float64Array(this.cells).fill(0.04);
+    this.near = neighbourCells[size] ??= Array.from({ length: this.cells }, (_, cell) => around(cell, 1, size));
     this.randomState = Math.imul(seed, 7919);
-    for (let i = 0; i < 11; i++) this.addFertility(0.5 + this.random() * 0.5);
-    this.land.set(this.fertility);
+    const patches = Math.round(this.cells / 471); // the same share of fertile land in every size
+    for (let i = 0; i < patches; i++) this.addFertility(0.5 + this.random() * 0.5);
+    this.land = this.fertility.slice();
 
     const centres: number[] = [];
     for (let tries = 0; centres.length < 5 && tries < 900; tries++) {
       const cell = this.randomCell();
-      if (this.fertility[cell] > 0.15 && centres.every((c) => distance(c, cell) > 22 - tries / 80)) centres.push(cell);
+      if (this.fertility[cell] > 0.15 && centres.every((c) => this.distance(c, cell) > 22 - tries / 80)) centres.push(cell);
     }
     for (const centre of centres) {
       const people = this.addPeople();
-      for (let cell = 0; cell < CELLS; cell++)
-        if (distance(cell, centre) < 7 && this.random() < 0.42) this.owner[cell] = people.id;
+      for (let cell = 0; cell < this.cells; cell++)
+        if (this.distance(cell, centre) < 7 && this.random() < 0.42) this.owner[cell] = people.id;
     }
     this.count();
     for (const p of this.peoples) this.remember(p);
@@ -128,17 +132,17 @@ export class Engine {
   neighbours(id: number) {
     const near = new Set<number>();
     this.owner.forEach((o, cell) => {
-      if (o === id) for (const n of NEIGHBOURS[cell]) near.add(this.owner[n]);
+      if (o === id) for (const n of this.near[cell]) near.add(this.owner[n]);
     });
     return this.living.filter((p) => p.id !== id && near.has(p.id));
   }
 
   /** One generation of nature and law. */
   step() {
-    const next = new Int16Array(CELLS).fill(-1);
+    const next = new Int16Array(this.cells).fill(-1);
     const start = this.randomCell(); // so that no corner of the map is paid for first
-    for (let i = 0; i < CELLS; i++) {
-      const cell = (start + i) % CELLS;
+    for (let i = 0; i < this.cells; i++) {
+      const cell = (start + i) % this.cells;
       next[cell] = this.nextOwner(cell);
     }
     this.owner = next;
@@ -154,7 +158,7 @@ export class Engine {
   private nextOwner(cell: number): number {
     const near = new Map<number, number>(); // people id -> households around this cell
     let total = 0;
-    for (const n of NEIGHBOURS[cell]) {
+    for (const n of this.near[cell]) {
       const id = this.owner[n];
       if (id >= 0) { near.set(id, (near.get(id) ?? 0) + 1); total++; }
     }
@@ -198,7 +202,7 @@ export class Engine {
   }
 
   private harvest() {
-    for (let cell = 0; cell < CELLS; cell++) {
+    for (let cell = 0; cell < this.cells; cell++) {
       const id = this.owner[cell];
       if (id >= 0) {
         const gathered = this.land[cell] * 0.06;
@@ -261,12 +265,12 @@ export class Engine {
   private parts(id: number): number[][] {
     const seen = new Set<number>();
     const parts: number[][] = [];
-    for (let cell = 0; cell < CELLS; cell++) {
+    for (let cell = 0; cell < this.cells; cell++) {
       if (this.owner[cell] !== id || seen.has(cell)) continue;
       const part = [cell];
       seen.add(cell);
       for (const c of part)
-        for (const n of around(c, 3))
+        for (const n of around(c, 3, this.size))
           if (this.owner[n] === id && !seen.has(n)) { seen.add(n); part.push(n); }
       parts.push(part);
     }
@@ -313,8 +317,8 @@ export class Engine {
       const cell = this.randomCell();
       if (this.fertility[cell] > this.fertility[richest]) richest = cell;
     }
-    for (let cell = 0; cell < CELLS; cell++) {
-      const d = distance(cell, richest) / 11;
+    for (let cell = 0; cell < this.cells; cell++) {
+      const d = this.distance(cell, richest) / 11;
       if (d < 1.5) this.fertility[cell] *= 1 - 0.85 * Math.exp(-d * d);
     }
     this.addFertility(0.9);
@@ -323,8 +327,8 @@ export class Engine {
   private addFertility(strength: number) {
     const centre = this.randomCell();
     const radius = 6 + this.random() * 9;
-    for (let cell = 0; cell < CELLS; cell++) {
-      const d = distance(cell, centre) / radius;
+    for (let cell = 0; cell < this.cells; cell++) {
+      const d = this.distance(cell, centre) / radius;
       if (d < 1.6) this.fertility[cell] = Math.min(1, this.fertility[cell] + strength * Math.exp(-d * d * 1.6));
     }
   }
@@ -336,7 +340,14 @@ export class Engine {
     return best[best.length > 1 ? Math.floor(this.random() * best.length) : 0][0];
   }
 
-  private randomCell() { return Math.floor(this.random() * CELLS); }
+  /** The edges wrap around. */
+  private distance(a: number, b: number) {
+    const dx = Math.abs((a % this.size) - (b % this.size));
+    const dy = Math.abs(Math.floor(a / this.size) - Math.floor(b / this.size));
+    return Math.hypot(Math.min(dx, this.size - dx), Math.min(dy, this.size - dy));
+  }
+
+  private randomCell() { return Math.floor(this.random() * this.cells); }
 
   private random() { // mulberry32
     this.randomState = (this.randomState + 0x6d2b79f5) | 0;
@@ -347,8 +358,8 @@ export class Engine {
 }
 
 /** Rebuilds the world from the laws in a record, without calling the model. */
-export function replay(seed: number, laws: { generation: number; people: number; law: Law | null }[], until = LAST_GENERATION): Engine {
-  const engine = new Engine(seed);
+export function replay(seed: number, laws: { generation: number; people: number; law: Law | null }[], until = LAST_GENERATION, size = SIZE): Engine {
+  const engine = new Engine(seed, size);
   while (!engine.done && engine.generation < until)
     if (engine.tick().length) engine.applyLaws(laws.filter((l) => l.generation === engine.generation));
   return engine;

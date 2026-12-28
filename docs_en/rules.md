@@ -10,7 +10,7 @@
 
 | Property | Value |
 |---|---|
-| Grid | 72 × 72, edges wrap around |
+| Grid | 96 × 96, edges wrap around |
 | Neighbourhood | The 8 surrounding cells |
 | Era | 60 generations |
 | Game | 8 eras, 480 generations |
@@ -32,7 +32,7 @@ Households of every people count as neighbours. A new household joins the people
 
 Each people has a single law. The law is the answer to this question: **For whom do you pay, against nature?**
 
-The names in the table are the identifiers used in the code. Both the player and the model see each law by its name in the game's language.
+The names in the table are the identifiers used in the code. The model sees each law by its name in the game's language. The player sees a clearer name on the screen: protect the lone, protect the crowd, protect the stranger, take in the neighbours. The [README](../README.md#laws) has an example of each law.
 
 | Law | Answer | Effect | Price |
 |---|---|---|---|
@@ -103,7 +103,7 @@ A people with no households left is finished and does not return. Its branch sta
 | Current state | Households and resources, next to the numbers from the previous reading |
 | Neighbours | Name, size, law |
 
-**Why are old interpretations not shown?** In the first experiment, peoples interpreted their own old interpretations instead of the text, and the trace of the text faded. The interpretations stay on the tree but are not given to the model.
+**Why are old interpretations not shown?** In earlier trials, peoples interpreted their own old interpretations instead of the text, and the trace of the text faded. Showing only the last interpretation gave the same result. The interpretations stay on the tree but are not given to the model.
 
 A people does not see the map, its neighbours' interpretations or what other peoples have lived through.
 

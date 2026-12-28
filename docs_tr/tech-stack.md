@@ -69,6 +69,7 @@ interface TreeNode {
 interface Game {
   readonly lang: Lang;       // başlarken seçilir, sonra değişmez
   seed: number;
+  size?: number;             // eski kayıtlarda yok, onlar 72 × 72
   text: string;
   model: string;
   version: string;           // motor ve istem sürümü

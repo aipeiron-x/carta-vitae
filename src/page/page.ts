@@ -1,5 +1,5 @@
 // The screen. Runs the same engine as the server, so only the readings travel.
-import { Engine, N, replay, type Law } from "../engine.ts";
+import { Engine, OLD_SIZE, replay, type Law } from "../engine.ts";
 import type { Game, TreeNode } from "../game.ts";
 import { en } from "../lang/en.ts";
 import { tr } from "../lang/tr.ts";
@@ -10,7 +10,7 @@ import { drawTree, lawShape, svg } from "./tree.ts";
 
 export const COLORS = ["#ff6b57", "#ffd84a", "#57c4ff", "#ff9bd6", "#f5f5ee", "#a98bff", "#3fe0c5", "#d99b62", "#5a7dff", "#d8456f"];
 
-type Settings = Pick<Game, "lang" | "model" | "text"> & { seed?: number };
+type Settings = Pick<Game, "lang" | "model" | "text"> & { seed?: number; size?: number };
 /** A game on the screen: its settings, the readings shown so far, and the world they led to. */
 export interface Shown { game: Settings; nodes: TreeNode[]; engine: Engine }
 
@@ -87,8 +87,8 @@ async function startScreen(draft: Settings, earlier?: Shown) {
 // ---------- game ----------
 
 async function openRecord(file: string) {
-  const { lang, model, text, seed, nodes }: Game = await (await fetch(`/api/games/${encodeURIComponent(file)}`)).json();
-  gameScreen({ game: { lang, model, text, seed }, nodes, engine: replay(seed, nodes) }).finish();
+  const { lang, model, text, seed, size = OLD_SIZE, nodes }: Game = await (await fetch(`/api/games/${encodeURIComponent(file)}`)).json();
+  gameScreen({ game: { lang, model, text, seed, size }, nodes, engine: replay(seed, nodes, undefined, size) }).finish();
 }
 
 async function live(settings: Settings, earlier?: Shown) {
@@ -97,11 +97,11 @@ async function live(settings: Settings, earlier?: Shown) {
     method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(settings),
   });
   const messages = response.ok ? lines(response) : null;
-  const seed = (await messages?.next())?.value?.seed;
+  const { seed, size } = (await messages?.next())?.value ?? {};
   if (!messages || seed === undefined) return startScreen(settings, earlier);
 
-  const engine = new Engine(seed);
-  const shown: Shown = { game: { ...settings, seed }, nodes: [], engine };
+  const engine = new Engine(seed, size);
+  const shown: Shown = { game: { ...settings, seed, size }, nodes: [], engine };
   const screen = gameScreen(shown, earlier);
   try {
     while (!engine.done) {
@@ -153,22 +153,22 @@ function gameScreen(shown: Shown, earlier?: Shown) {
   const branch = h("ol", { className: "branch" });
   const actions = h("div", { className: "row", hidden: true },
     h("button", { className: "go", onclick: () => startScreen(shown.game, shown) }, ui.sameWorld),
-    h("button", { onclick: () => startScreen({ ...shown.game, seed: undefined }) }, ui.newWorld));
+    h("button", { onclick: () => startScreen({ ...shown.game, seed: undefined, size: undefined }) }, ui.newWorld));
   const trees = [shown, ...(earlier ? [earlier] : [])].map((from) => ({ from, box: h("div", { className: "tree" }) }));
 
   main.replaceChildren(title(), h("p", { className: "text" }, `“${shown.game.text}”`),
     h("div", { className: "game" },
       h("section", {}, map, count, message, now),
-      h("div", { className: "trees" }, actions,
+      h("div", { className: "trees" }, actions, legend(),
         ...trees.map(({ from, box }) => h("section", {},
-          ...(from === earlier ? [h("h2", {}, `${ui.earlier}: “${from.game.text}”`)] : []), box)),
-        legend()),
+          ...(from === earlier ? [h("h2", {}, `${ui.earlier}: “${from.game.text}”`)] : []), box))),
       h("section", { className: "path" }, h("h2", {}, ui.branch), branch)));
 
   function legend() {
-    const laws = Object.entries(language.laws) as [Law, string][];
-    return h("p", { className: "legend soft" }, ...laws.map(([law, name]) =>
-      h("span", {}, svg("svg", { width: 18, height: 18, viewBox: "-9 -9 18 18", "aria-hidden": "true" }, lawShape(law, "currentColor")), name)));
+    const laws = Object.entries(ui.lawNames) as [Law, string][];
+    return h("section", { className: "legend" }, h("h2", {}, ui.lawsTitle), h("ul", {}, ...laws.map(([law, name]) =>
+      h("li", {}, svg("svg", { width: 18, height: 18, viewBox: "-9 -9 18 18", "aria-hidden": "true" }, lawShape(law, "currentColor")),
+        h("span", {}, h("b", {}, name), h("span", { className: "soft" }, `: ${ui.lawMeaning[law]}`))))));
   }
 
   /** The map and the count, for the present or for the selected reading. */
@@ -189,7 +189,7 @@ function gameScreen(shown: Shown, earlier?: Shown) {
         (id) => { selected = { from: tree.from, id }; render(); });
     now.hidden = !selected;
     if (selected) {
-      const past = replay(from.game.seed!, from.nodes, from.nodes[id].generation);
+      const past = replay(from.game.seed!, from.nodes, from.nodes[id].generation, from.game.size);
       paint(map, past);
       describe(past);
     } else passTime();
@@ -198,7 +198,7 @@ function gameScreen(shown: Shown, earlier?: Shown) {
 
   /** Every reading on the way from the root to this one. */
   function showBranch(from: Shown, tip: number) {
-    const { event, laws, noLaw, ui } = languages[from.game.lang];
+    const { event, noLaw, ui } = languages[from.game.lang];
     const path: TreeNode[] = [];
     for (let id: number | null = tip; id !== null && id >= 0; id = from.nodes[id].parent) path.unshift(from.nodes[id]);
     const name = (people: number) => from.engine.peoples[people].name;
@@ -209,7 +209,7 @@ function gameScreen(shown: Shown, earlier?: Shown) {
           ` · ${ui.generation(n.generation)} · ${ui.households(n.households)}`),
         h("p", { className: "soft" }, n.events.map((e) => event(e, n.people, name)).join(" ")),
         n.unanswered ? h("p", {}, ui.unanswered) : h("q", {}, n.interpretation),
-        h("p", {}, `→ ${n.law ? laws[n.law] : noLaw}`))),
+        h("p", {}, `→ ${n.law ? ui.lawNames[n.law] : noLaw}`))),
       ...(path.length ? [] : [h("li", { className: "soft" }, ui.nobodyYet)]));
   }
 
@@ -223,11 +223,11 @@ function gameScreen(shown: Shown, earlier?: Shown) {
 }
 
 function paint(canvas: HTMLCanvasElement, engine: Engine) {
-  const size = 8;
-  if (canvas.width !== N * size) canvas.width = canvas.height = N * size;
+  const size = 8, side = engine.size;
+  if (canvas.width !== side * size) canvas.width = canvas.height = side * size;
   const pen = canvas.getContext("2d")!;
   engine.owner.forEach((id, cell) => {
-    const x = (cell % N) * size, y = Math.floor(cell / N) * size, land = engine.land[cell];
+    const x = (cell % side) * size, y = Math.floor(cell / side) * size, land = engine.land[cell];
     pen.fillStyle = `rgb(${13 + land * 50} ${26 + land * 118} ${21 + land * 52})`;
     pen.fillRect(x, y, size, size);
     if (id < 0) return;

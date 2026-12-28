@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { CELLS, Engine, LAST_GENERATION, N, type Law } from "./engine.ts";
+import { Engine, LAST_GENERATION, OLD_SIZE, SIZE, type Law } from "./engine.ts";
 
 const LAWS: Law[] = ["lone", "crowd", "stranger", "none"];
 
@@ -8,11 +8,11 @@ const LAWS: Law[] = ["lone", "crowd", "stranger", "none"];
 function world(...households: number[][]) {
   const engine = new Engine(1);
   engine.owner.fill(-1);
-  for (const [x, y, people = 0] of households) engine.owner[y * N + x] = people;
+  for (const [x, y, people = 0] of households) engine.owner[y * SIZE + x] = people;
   return engine;
 }
 const cells = (engine: Engine) =>
-  [...engine.owner.keys()].filter((c) => engine.owner[c] >= 0).map((c) => `${c % N},${Math.floor(c / N)}`).sort();
+  [...engine.owner.keys()].filter((c) => engine.owner[c] >= 0).map((c) => `${c % SIZE},${Math.floor(c / SIZE)}`).sort();
 
 test("nature: block, blinker and glider", () => {
   const block = world([5, 5], [6, 5], [5, 6], [6, 6]);
@@ -49,7 +49,7 @@ test("each law pays for the household it names", () => {
   const none = world([5, 5, 0], [6, 5, 1], [5, 6, 1], [6, 6, 1]);
   none.peoples[1].law = "none";
   none.step();
-  assert.equal(none.owner[5 * N + 5], 1);
+  assert.equal(none.owner[5 * SIZE + 5], 1);
 });
 
 test("without resources there is no exception", () => {
@@ -64,13 +64,21 @@ test("same seed and same laws give the same world, stock stays in bounds", () =>
   const run = () => {
     const engine = new Engine(7);
     while (!engine.done) {
-      engine.applyLaws(engine.advance().map((people) => ({ people, law: LAWS[(people + engine.generation / 20) % 4] })));
-      for (const p of engine.living) assert.ok(p.stock >= 0 && p.stock <= 60 + p.households * 2);
+      const readers = engine.tick();
+      for (const p of engine.living) { // a people that has just split is brought within bounds in the next generation
+        const hasSplit = p.events.some((e) => e.type === "split");
+        assert.ok(p.stock >= 0 && (hasSplit || p.stock <= 60 + p.households * 2));
+      }
+      engine.applyLaws(readers.map((people) => ({ people, law: LAWS[(people + engine.generation / 20) % 4] })));
     }
     return engine;
   };
   const [a, b] = [run(), run()];
-  assert.equal(a.owner.length, CELLS);
+  assert.equal(a.owner.length, SIZE * SIZE);
   assert.deepEqual(a.owner, b.owner);
   assert.ok(a.generation === LAST_GENERATION || !a.living.length);
+});
+
+test("a world can still be built in its old size", () => {
+  assert.equal(new Engine(1, OLD_SIZE).owner.length, 72 * 72);
 });

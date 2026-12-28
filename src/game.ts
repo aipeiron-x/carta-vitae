@@ -1,14 +1,15 @@
 // The loop: run the world, let peoples read when something happens, grow the tree.
 import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
-import { Engine, type GameEvent, type Law } from "./engine.ts";
+import { Engine, SIZE, type GameEvent, type Law } from "./engine.ts";
 import { languages, read, type Answer, type Lang, type Observation } from "./reading.ts";
 
 export const GAMES = process.env.GAMES ?? join(import.meta.dirname, "..", "games");
 
 // 2: old interpretations are no longer shown to the model. 3: the law "none" is described neutrally.
-// 4: only the last interpretation is shown.
-export const VERSION = "4";
+// 4 showed the last interpretation and was given up (experiment 4), so 5 reads like 3.
+// 5: the world is larger, 96 x 96 instead of 72 x 72.
+export const VERSION = "5";
 const MEMORY = 6;
 
 export interface TreeNode {
@@ -27,6 +28,7 @@ export interface TreeNode {
 export interface Game {
   readonly lang: Lang;
   seed: number;
+  size?: number; // missing in old records, see OLD_SIZE
   text: string;
   model: string;
   version: string;
@@ -35,7 +37,7 @@ export interface Game {
   nodes: TreeNode[];
 }
 
-export type Settings = Pick<Game, "lang" | "seed" | "text" | "model" | "pastHidden">;
+export type Settings = Pick<Game, "lang" | "seed" | "size" | "text" | "model" | "pastHidden">;
 type Reader = (model: string, lang: Lang, observation: Observation) => Promise<Answer | null>;
 
 interface Hooks {
@@ -45,8 +47,8 @@ interface Hooks {
 }
 
 export async function play(settings: Settings, { onReading, onNode, reader = read }: Hooks = {}): Promise<Game> {
-  const engine = new Engine(settings.seed);
-  const game: Game = { ...settings, version: VERSION, peoples: [], nodes: [] };
+  const engine = new Engine(settings.seed, settings.size);
+  const game: Game = { ...settings, size: engine.size, version: VERSION, peoples: [], nodes: [] };
   const tips: (number | null)[] = []; // people id -> its latest node
 
   while (!engine.done) {
@@ -110,7 +112,6 @@ function observe(engine: Engine, game: Game, id: number, tip: number | null): Ob
   const shown = !game.pastHidden;
   return {
     text: game.text,
-    lastReading: shown && tip !== null ? game.nodes[tip].interpretation : "",
     memory: shown ? branch(game, tip).map(({ generation, households, resources, events, people, law }) =>
       ({ generation, households, resources, events: describe(events, people), law: lawName(law) })) : [],
     generation: engine.generation,

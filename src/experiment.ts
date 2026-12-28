@@ -11,7 +11,7 @@ const TEXTS = {
   tr: ["Misafiri koru.", "Kimseye boyun eğme."],
   en: ["Protect the guest.", "Bow to no one."],
 };
-const SEEDS = [1, 2, 3, 4, 5];
+const SEEDS = [1, 2, 4, 5, 6]; // nothing ever happens in world 3
 const RUNS = { A: { text: 0 }, A2: { text: 0 }, B: { text: 0, pastHidden: true }, C: { text: 1 } };
 const SHEET = 20; // interpretations on each reader's sheet
 type Run = keyof typeof RUNS;

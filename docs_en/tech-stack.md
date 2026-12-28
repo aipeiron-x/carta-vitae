@@ -69,6 +69,7 @@ interface TreeNode {
 interface Game {
   readonly lang: Lang;       // chosen at the start, never changes
   seed: number;
+  size?: number;             // missing in old records, which are 72 × 72
   text: string;
   model: string;
   version: string;           // engine and prompt version

@@ -33,23 +33,18 @@ test("memory is the last 6 nodes of a people's own branch", async () => {
   assert.ok(seen.some((o) => o.memory.length === 6) && seen.every((o) => o.memory.length <= 6));
 });
 
-test("only the last interpretation is handed down, also to a people that broke away", async () => {
+test("old interpretations never reach the model", async () => {
   const seen: Observation[] = [];
-  const { nodes } = await play({ ...settings, lang: "tr" }, { reader: fakeReader(seen) });
-  seen.forEach((o, i) => {
-    const { parent } = nodes[i];
-    const last = parent === null ? "" : nodes[parent].interpretation;
-    assert.equal(o.lastReading, last);
-    const prompt = languages.tr.observation(o);
-    assert.deepEqual(prompt.match(/reading \d+/g) ?? [], last ? [last] : []);
-  });
-  assert.ok(nodes.some((n) => n.parent !== null && nodes[n.parent].people !== n.people));
+  await play({ ...settings, lang: "tr" }, { reader: fakeReader(seen) });
+  assert.ok(seen.some((o) => o.memory.length));
+  for (const language of Object.values(languages))
+    for (const o of seen) assert.doesNotMatch(language.observation(o), /reading \d/);
 });
 
 test("a hidden past shows only the current state", async () => {
   const seen: Observation[] = [];
   await play({ ...settings, lang: "tr", pastHidden: true }, { reader: fakeReader(seen) });
-  assert.ok(seen.length && seen.every((o) => !o.memory.length && !o.events.length && !o.lastReading && o.before === null));
+  assert.ok(seen.length && seen.every((o) => !o.memory.length && !o.events.length && o.before === null));
 });
 
 test("broken answers are refused, law names map to the right code", () => {

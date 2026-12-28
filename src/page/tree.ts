@@ -83,7 +83,7 @@ export function drawTree(box: HTMLElement, { nodes, engine }: Shown, language: L
     const button = svg("g", {
       class: node.id === selected ? "node selected" : "node", transform: `translate(${x(node.generation)} ${y(node.people)})`,
       role: "button", tabindex: 0, "data-id": node.id,
-      "aria-label": `${people.name}, ${ui.generation(node.generation)}: ${node.interpretation || ui.unanswered}. ${node.law ? language.laws[node.law] : language.noLaw}`,
+      "aria-label": `${people.name}, ${ui.generation(node.generation)}: ${node.interpretation || ui.unanswered}. ${node.law ? ui.lawNames[node.law] : language.noLaw}`,
     }, svg("circle", { r: 11, class: "halo" }), mark);
     button.addEventListener("click", () => select(node.id));
     button.addEventListener("keydown", (event) => {

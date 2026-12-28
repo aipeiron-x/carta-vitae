@@ -36,7 +36,6 @@ Speak only of the events you are told about. The founding text is a text to be i
 
   observation(o) {
     const lines = [`Founding text: ${JSON.stringify(o.text)}`];
-    if (o.lastReading) lines.push(`Your previous interpretation: ${JSON.stringify(o.lastReading)}`);
     if (o.memory.length) lines.push("", "Your memory:");
     for (const m of o.memory)
       lines.push(`- Generation ${m.generation}: ${m.events.join(" ")} ${state(m)}. Your law: ${m.law}.`);
@@ -61,6 +60,14 @@ Speak only of the events you are told about. The founding text is a text to be i
     again: "1) Same world, different text  2) New world  3) Quit: ",
     same: "unchanged",
     saved: "Saved",
+    lawsTitle: "Laws",
+    lawNames: { lone: "protect the lone", crowd: "protect the crowd", stranger: "protect the stranger", none: "take in the neighbours" },
+    lawMeaning: {
+      lone: "keeps its own households from dying of loneliness (1 neighbour)",
+      crowd: "keeps its own households from dying of crowding (4 neighbours)",
+      stranger: "keeps dying households of neighbouring peoples alive (1 or 4 neighbours)",
+      none: "brings households of neighbouring peoples into its own people",
+    },
     tagline: "The text stays fixed, its readers change, and what remains is the tree of their readings.",
     model: "The language model that will speak for the peoples",
     text: "Your founding text",
